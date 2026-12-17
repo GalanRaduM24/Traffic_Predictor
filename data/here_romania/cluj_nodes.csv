@@ -1,0 +1,1534 @@
+node,pc,qd,street,length_km,free_flow
+17437+,17437,+,Baciu,3.54608,50.0
+3603+,3603,+,Bulevardul 1 Decembrie 1918,1.18544,45.8
+3603-,3603,-,Bulevardul 1 Decembrie 1918,3.95573,46.9
+3604+,3604,+,DJ107R,0.54731,45.7
+3604-,3604,-,DJ107R,0.39283,42.0
+3605+,3605,+,Strada Primaverii,0.34079,34.0
+3605-,3605,-,Strada Primaverii,0.26975,41.7
+3606+,3606,+,Strada Campului,0.20474,29.0
+3606-,3606,-,Strada Campului,0.29209,38.3
+3607+,3607,+,Calea Turzii,1.07314,45.9
+3607-,3607,-,Calea Turzii,0.18813,40.8
+3608+,3608,+,Strada Buna Ziua,1.01385,49.1
+3608-,3608,-,Strada Buna Ziua,0.97082,49.5
+3609-,3609,-,Strada Fagetului,1.00537,48.9
+4279+,4279,+,Aeroportul Cluj Napoca,1.19689,50.0
+4279-,4279,-,Aeroportul Cluj Napoca,1.29138,46.0
+4280+,4280,+,Strada Branului,0.61787,50.0
+4280-,4280,-,Strada Branului,0.81142,49.6
+4281+,4281,+,Calea Someseni,0.50898,49.1
+4281-,4281,-,Calea Someseni,0.77342,49.8
+4282+,4282,+,Strada Teodor Mihali,0.55116,46.0
+4282-,4282,-,Strada Teodor Mihali,0.66889,49.8
+4283+,4283,+,Strada Fabricii,0.40346,37.6
+4283-,4283,-,Strada Fabricii,0.31098,38.4
+4284-,4284,-,Piata Avram Iancu,0.27942,31.600000000000005
+4285+,4285,+,Strada Regele Ferdinand,0.02329,31.0
+4285-,4285,-,Strada Regele Ferdinand,0.15162,40.5
+4286-,4286,-,Strada Memorandumului,0.12344,40.0
+4320+,4320,+,Strada Tudor Vladimirescu (Cluj),0.13855,47.2
+4320-,4320,-,Strada Tudor Vladimirescu (Cluj),3.59114,49.6
+4321+,4321,+,Strada Giordano Bruno,0.15285,38.9
+4321-,4321,-,Strada Giordano Bruno,0.30388,44.5
+4322+,4322,+,Piata Garii,0.2767,37.6
+4322-,4322,-,Piata Garii,0.32935,31.0
+4323+,4323,+,Strada E. Racovita / Strada Dacia,0.12561,28.700000000000003
+4323-,4323,-,Strada E. Racovita / Strada Dacia,0.30541,34.7
+4324+,4324,+,Piata Mihai Viteazu / Strada G. Baritiu,0.09996,24.9
+4324-,4324,-,Piata Mihai Viteazu / Strada G. Baritiu,0.12561,30.200000000000003
+4325+,4325,+,DN1C / Piata Unirii,0.01569,29.0
+6271+,6271,+,Floresti,3.50285,46.9
+6272+,6272,+,Strada Ravasului,0.26053,44.7
+6272-,6272,-,Strada Ravasului,0.54731,42.6
+6273+,6273,+,Aleea Parang,0.23982,42.7
+6273-,6273,-,Aleea Parang,0.24594,44.5
+6274+,6274,+,Strada Mehedinti,0.27452,39.1
+6274-,6274,-,Strada Mehedinti,0.31741,40.6
+6275+,6275,+,Strada Frunzisului,1.69949,37.6
+6275-,6275,-,Strada Frunzisului,0.19865,26.3
+6276+,6276,+,Strada Lunii,0.2036,39.7
+6276-,6276,-,Strada Lunii,1.70991,35.3
+6277+,6277,+,Strada Zorilor,0.38344,46.0
+6277-,6277,-,Strada Zorilor,0.15975,30.0
+6278+,6278,+,Strada Viilor,0.38921,46.2
+6278-,6278,-,Strada Viilor,0.41098,29.799999999999997
+6279+,6279,+,Strada Ceahlau,0.43364,48.9
+6279-,6279,-,Strada Ceahlau,0.36193,50.0
+6280+,6280,+,Strada Republicii,0.10913,42.4
+6280-,6280,-,Strada Republicii,0.43364,47.3
+6545+,6545,+,DN1N (Cluj Napoca Bypass),1.35218,46.6
+6546+,6546,+,Strada Elicei,1.32526,41.8
+6546-,6546,-,Strada Elicei,1.19689,50.0
+6547+,6547,+,Strada Grigore Ignat,0.81142,50.0
+6547-,6547,-,Strada Grigore Ignat,1.32526,37.4
+6548+,6548,+,Strada Nirajului,0.43184,48.2
+6548-,6548,-,Strada Nirajului,0.35342,48.6
+6549+,6549,+,Strada Siretului,0.37205,48.3
+6549-,6549,-,Strada Siretului,0.43184,48.4
+6550+,6550,+,Strada Crinului,0.12675,38.5
+6550-,6550,-,Strada Crinului,0.3288,39.6
+6551+,6551,+,Strada Anghel Saligny,0.35007,34.0
+6551-,6551,-,Strada Anghel Saligny,0.15229,41.5
+6552-,6552,-,Strada Pet\u0151fi S\xe1ndor,0.34641,37.4
+6553-,6553,-,Strada Paris,0.4076,39.5
+6554-,6554,-,Strada Cuza Voda,0.07132,20.5
+6555-,6555,-,Strada Frederic Ioliot Curie,0.19657,39.7
+6556-,6556,-,Strada D\xe1vid Ferenc,0.09832,39.9
+6621+,6621,+,Strada Cantonului,1.79886,71.6
+6622+,6622,+,DJ505S Nord,3.10328,80.1
+6622-,6622,-,DJ505S Nord,1.84157,70.3
+6623-,6623,-,DJ505S Sud,3.01207,81.2
+7493+,7493,+,Calea Baciului (DN1F),0.2251,36.0
+7493-,7493,-,Calea Baciului (DN1F),0.02795,36.1
+7494+,7494,+,Strada Lombului,0.1786,40.9
+7494-,7494,-,Strada Lombului,0.17462,44.3
+7495+,7495,+,Strada Taietura Turcului,0.04146,25.0
+7495-,7495,-,Strada Taietura Turcului,0.22006,35.8
+7497+,7497,+,Strada Tudor Vladimirescu,0.13716,25.8
+7497-,7497,-,Strada Tudor Vladimirescu,0.07039,26.0
+7498+,7498,+,Strada Romulus Vuia,0.38319,38.6
+7498-,7498,-,Strada Romulus Vuia,0.06676,24.4
+7499+,7499,+,Strada Vantului,0.02339,50.0
+7499-,7499,-,Strada Vantului,0.38319,37.8
+7500+,7500,+,Aleea Muzeului Etnografic,0.46172,30.0
+7500-,7500,-,Aleea Muzeului Etnografic,0.02339,43.5
+7501+,7501,+,Strada Don\xe1th,0.00889,28.0
+7501-,7501,-,Strada Don\xe1th,0.47061,22.2
+7503+,7503,+,Strada A. Davilla,0.27589,33.5
+7503-,7503,-,Strada A. Davilla,0.02635,30.0
+7504+,7504,+,Strada Paul Ioan,0.28892,33.9
+7504-,7504,-,Strada Paul Ioan,0.24954,33.8
+7505+,7505,+,Strada Fantanele,0.27636,28.100000000000005
+7506+,7506,+,Strada Miraslau,0.29036,43.9
+7506-,7506,-,Strada Miraslau,0.27636,23.1
+7507+,7507,+,Strada Iacob Bologa,0.18528,49.8
+7507-,7507,-,Strada Iacob Bologa,0.29036,45.1
+7508+,7508,+,Strada Uliului,0.2675,48.1
+7508-,7508,-,Strada Uliului,0.18528,49.1
+7509+,7509,+,Strada \u0162iblesului,0.31307,46.1
+7509-,7509,-,Strada \u0162iblesului,0.2675,47.8
+7510+,7510,+,Strada Hateg,0.10079,41.7
+7510-,7510,-,Strada Hateg,0.31307,46.6
+7511+,7511,+,Strada Taietura Turcului,0.01158,41.0
+7511-,7511,-,Strada Taietura Turcului,0.11238,41.8
+7513+,7513,+,Strada Don\xe1th,0.18896,37.2
+7513-,7513,-,Strada Don\xe1th,0.04916,33.0
+7514+,7514,+,Strada Fantanele,0.10275,31.100000000000005
+7514-,7514,-,Strada Fantanele,0.17957,31.100000000000005
+7515+,7515,+,Strada Profesor Tudor Ciortea,0.04428,30.0
+7515-,7515,-,Strada Profesor Tudor Ciortea,0.06297,32.3
+7516+,7516,+,Bulevardul 1 Decembrie 1918,0.02836,30.700000000000003
+7516-,7516,-,Bulevardul 1 Decembrie 1918,0.07769,32.0
+7518+,7518,+,Calea Floresti (DN1),0.67762,49.5
+7518-,7518,-,Calea Floresti (DN1),0.45405,49.8
+7519+,7519,+,Strada Frasinului,0.78709,43.1
+7519-,7519,-,Strada Frasinului,0.28932,37.7
+7520+,7520,+,Strada Miraslau,0.30876,30.899999999999995
+7520-,7520,-,Strada Miraslau,0.74989,48.3
+7521+,7521,+,Strada Heine,0.17489,49.6
+7521-,7521,-,Strada Heine,0.27652,46.0
+7522+,7522,+,Strada Petuniei,0.40514,28.700000000000003
+7522-,7522,-,Strada Petuniei,0.17489,50.0
+7523+,7523,+,Strada Iancu De Hunedoara,0.214,50.0
+7523-,7523,-,Strada Iancu De Hunedoara,0.12427,50.0
+7524+,7524,+,Strada G. Gheorghe Pomut,0.20891,45.8
+7524-,7524,-,Strada G. Gheorghe Pomut,0.214,50.0
+7525+,7525,+,Strada Garibaldi,0.1405,32.9
+7525-,7525,-,Strada Garibaldi,0.20891,35.0
+7526+,7526,+,Strada \u0162ebei,0.275,36.1
+7526-,7526,-,Strada \u0162ebei,0.1405,38.5
+7527+,7527,+,Strada Ion Ghica,0.38939,45.7
+7527-,7527,-,Strada Ion Ghica,0.275,35.7
+7528+,7528,+,Piata Closca Si Crisan,0.04767,35.0
+7528-,7528,-,Piata Closca Si Crisan,0.43706,44.5
+7530+,7530,+,Strada Taietura Turcului,0.224,42.4
+7530-,7530,-,Strada Taietura Turcului,0.03314,41.5
+7531+,7531,+,Strada George Enescu,0.12316,42.2
+7531-,7531,-,Strada George Enescu,0.19085,42.5
+7532+,7532,+,Strada Traian Grozavescu,0.23902,45.4
+7532-,7532,-,Strada Traian Grozavescu,0.12316,47.4
+7533+,7533,+,Strada \u0162ebei,0.11434,39.4
+7533-,7533,-,Strada \u0162ebei,0.23902,44.7
+7534+,7534,+,Strada C. A. Rosetti,0.1262,41.7
+7534-,7534,-,Strada C. A. Rosetti,0.11434,39.9
+7535+,7535,+,Strada Ion Ghica,0.34434,47.0
+7535-,7535,-,Strada Ion Ghica,0.1262,41.8
+7536+,7536,+,Strada Octavian Goga,0.01513,35.6
+7536-,7536,-,Strada Octavian Goga,0.36773,44.4
+7538+,7538,+,Strada Octavian Goga,0.05861,38.0
+7538-,7538,-,Strada Octavian Goga,0.02338,31.600000000000005
+7539+,7539,+,Strada Dragalina,0.04615,27.5
+7539-,7539,-,Strada Dragalina,0.04348,35.7
+7540+,7540,+,Bulevardul 1 Decembrie 1918,0.02691,28.0
+7540-,7540,-,Bulevardul 1 Decembrie 1918,0.04615,34.7
+7541+,7541,+,Strada Mamaia,0.04937,29.0
+7541-,7541,-,Strada Mamaia,0.02691,29.0
+7542+,7542,+,Splaiul Independentei,0.01305,25.0
+7542-,7542,-,Splaiul Independentei,0.06243,24.2
+7544-,7544,-,Piata Closca Si Crisan,0.0546,30.0
+7545-,7545,-,Strada Dragalina,0.29764,30.0
+7547+,7547,+,Strada Horea (DN1F),0.14176,27.100000000000005
+7548+,7548,+,Strada Emil Racovita,0.34762,25.0
+7549-,7549,-,Strada Mamaia,0.34762,30.0
+7550-,7550,-,Piata Closca Si Crisan,0.35747,20.6
+7552+,7552,+,Bulevardul 1 Decembrie 1918,0.66632,50.0
+7552-,7552,-,Bulevardul 1 Decembrie 1918,0.45665,50.0
+7553+,7553,+,Strada Arinilor,0.08324,50.0
+7553-,7553,-,Strada Arinilor,0.20966,48.7
+7554+,7554,+,Strada Ciobanului,0.34761,46.6
+7554-,7554,-,Strada Ciobanului,0.08324,41.0
+7555+,7555,+,Strada Agronomilor,0.13151,45.3
+7555-,7555,-,Strada Agronomilor,0.34761,44.2
+7556+,7556,+,Strada Taberei,0.08128,42.9
+7556-,7556,-,Strada Taberei,0.13151,45.5
+7557+,7557,+,Strada Primaverii,0.27444,50.0
+7557-,7557,-,Strada Primaverii,0.35573,50.0
+7559+,7559,+,Strada Primaverii,0.34608,50.0
+7559-,7559,-,Strada Primaverii,0.22257,50.0
+7560+,7560,+,Strada Campului,0.21684,45.7
+7560-,7560,-,Strada Campului,0.15189,48.6
+7561+,7561,+,Aleea Tarnita,0.55428,47.8
+7561-,7561,-,Aleea Tarnita,0.19663,41.6
+7562+,7562,+,Strada Marginasa,0.07377,44.3
+7562-,7562,-,Strada Marginasa,0.62806,45.7
+7564+,7564,+,Strada Marginasa,0.17405,45.9
+7564-,7564,-,Strada Marginasa,0.05511,39.0
+7565+,7565,+,Strada Moldovei,0.04493,46.0
+7565-,7565,-,Strada Moldovei,0.11894,39.0
+7566+,7566,+,Strada Clinicilor,0.13912,46.0
+7566-,7566,-,Strada Clinicilor,0.04493,38.0
+7567+,7567,+,Strada George Cosbuc,0.41768,46.7
+7567-,7567,-,Strada George Cosbuc,0.13912,32.7
+7568+,7568,+,Strada Dr. Iuliu Hatieganu,0.28019,46.2
+7568-,7568,-,Strada Dr. Iuliu Hatieganu,0.41768,46.1
+7569+,7569,+,Strada Vasile Alecsandri,0.07161,38.8
+7569-,7569,-,Strada Vasile Alecsandri,0.28019,46.7
+7570+,7570,+,Strada Petru Maior,0.02593,34.0
+7570-,7570,-,Strada Petru Maior,0.07161,37.2
+7571+,7571,+,Strada Emil Isac,0.02392,34.0
+7573+,7573,+,Strada Emil Isac,0.04166,29.399999999999995
+7574+,7574,+,Strada Samuil Micu,0.12668,34.0
+7575+,7575,+,Strada Ion Ratiu,0.0864,37.3
+7576+,7576,+,Piata Unirii,0.01513,40.0
+7578+,7578,+,Calea Motilor,0.16679,23.9
+7578-,7578,-,Calea Motilor,0.02968,27.700000000000003
+7579+,7579,+,Piata Lucian Blaga,0.02369,31.5
+7579-,7579,-,Piata Lucian Blaga,0.1608,25.7
+7581+,7581,+,Strada Clinicilor,0.04502,21.5
+7581-,7581,-,Strada Clinicilor,0.04618,28.700000000000003
+7582+,7582,+,Strada Petru Maior,0.03311,23.0
+7582-,7582,-,Strada Petru Maior,0.02718,30.0
+7583+,7583,+,Strada Republicii,0.02478,24.0
+7583-,7583,-,Strada Republicii,0.05789,29.799999999999997
+7585-,7585,-,Strada Republicii,0.01767,37.0
+7586-,7586,-,Strada Potaissa,0.01901,38.0
+7587-,7587,-,Strada Fortaretei,0.10672,37.8
+7588-,7588,-,Strada Universitatii,0.13285,37.5
+7590-,7590,-,Strada Memorandumului,0.02709,50.0
+7591-,7591,-,Strada Napoca,0.16852,49.7
+7592-,7592,-,Bulevardul Eroilor,0.10077,34.9
+7593-,7593,-,Strada Iuliu Maniu,0.11584,24.8
+7594-,7594,-,Bulevardul 21 Decembrie 1989,0.09873,21.1
+7595-,7595,-,Piata Unirii,0.02329,41.3
+7597-,7597,-,Piata Unirii,0.02245,40.0
+7598-,7598,-,Strada Hermann Oberth,0.11765,39.3
+7599-,7599,-,Strada Baba Novac,0.27349,34.0
+7600-,7600,-,Piata Stefan Cel Mare,0.13022,31.700000000000003
+7602-,7602,-,Strada Cuza Voda,0.01634,28.0
+7603-,7603,-,Strada Iuliu Maniu,0.10458,32.8
+7604-,7604,-,Bulevardul Eroilor,0.11131,31.0
+7605-,7605,-,Calea Dorobantilor,0.08135,33.5
+7606-,7606,-,Bulevardul 21 Decembrie 1989,0.23775,34.6
+7608-,7608,-,Piata Avram Iancu,0.01921,38.0
+7609-,7609,-,Strada P. Rosca,0.12975,44.0
+7610-,7610,-,Strada Pitesti,0.16472,47.3
+7611-,7611,-,Strada Rubin Patitia,0.1742,46.3
+7612-,7612,-,Strada Aurel Suciu,0.21897,39.2
+7613-,7613,-,Strada Pet\u0151fi S\xe1ndor,0.02209,38.0
+7614-,7614,-,Strada Anghel Saligny,0.32731,45.6
+7615-,7615,-,Aleea Bibliotecii,0.4782,45.1
+7616-,7616,-,Strada Progresului,0.24002,38.2
+7617-,7617,-,Strada Teodor Mihali,0.13583,25.3
+7619+,7619,+,Bulevardul Eroilor,0.1294,35.1
+7619-,7619,-,Bulevardul Eroilor,0.0418,35.6
+7620+,7620,+,Strada Ion I. C. Bratianu,0.08268,41.0
+7620-,7620,-,Strada Ion I. C. Bratianu,0.07862,37.0
+7621+,7621,+,Strada Posada,0.06379,40.2
+7621-,7621,-,Strada Posada,0.15932,32.0
+7623+,7623,+,Piata Stefan Cel Mare,0.08172,26.700000000000003
+7624+,7624,+,Piata Cipariu,0.0195,28.0
+7626+,7626,+,Strada Avram Iancu,0.24885,30.100000000000005
+7626-,7626,-,Strada Avram Iancu,0.04225,41.0
+7627+,7627,+,Strada Milton Lehrer,0.28731,32.8
+7627-,7627,-,Strada Milton Lehrer,0.09098,45.7
+7628+,7628,+,Strada Brasov,0.17124,50.0
+7628-,7628,-,Strada Brasov,0.13011,49.0
+7629+,7629,+,Strada Nicolae Iorga,0.27496,50.0
+7629-,7629,-,Strada Nicolae Iorga,0.17124,50.0
+7630+,7630,+,Strada Silviu Dragomir,0.09623,50.0
+7630-,7630,-,Strada Silviu Dragomir,0.27496,50.0
+7631+,7631,+,Strada Gheorghe Doja,0.15693,50.0
+7631-,7631,-,Strada Gheorghe Doja,0.09623,50.0
+7632+,7632,+,Strada J\xf3zsef Attila,0.09622,50.0
+7632-,7632,-,Strada J\xf3zsef Attila,0.15693,50.0
+7633+,7633,+,Strada Iosif Vulcan,0.10674,45.5
+7633-,7633,-,Strada Iosif Vulcan,0.09622,50.0
+7634+,7634,+,Strada Eftimie Murgu,0.30358,22.6
+7634-,7634,-,Strada Eftimie Murgu,0.10674,47.7
+7635+,7635,+,Strada Observatorului,0.04237,28.200000000000003
+7635-,7635,-,Strada Observatorului,0.35128,34.9
+7637-,7637,-,Strada Posada,0.0154,34.0
+7638-,7638,-,Strada Avram Iancu,0.07002,29.399999999999995
+7640-,7640,-,Calea Turzii,0.07062,26.600000000000005
+7641-,7641,-,Piata Cipariu,0.09174,29.399999999999995
+7643+,7643,+,Strada Posada,0.08008,33.0
+7644+,7644,+,Strada Voltaire,0.03801,31.0
+7645+,7645,+,Strada Milton Lehrer,0.03436,25.0
+7647+,7647,+,Piata Cipariu,0.11848,29.899999999999995
+7647-,7647,-,Piata Cipariu,0.03898,30.0
+7648+,7648,+,Strada Constantin Brancusi,0.14435,35.4
+7648-,7648,-,Strada Constantin Brancusi,0.12099,31.600000000000005
+7649+,7649,+,Strada Valeriu Braniste,0.15653,44.6
+7649-,7649,-,Strada Valeriu Braniste,0.10748,42.6
+7650+,7650,+,Strada Seceratorilor,0.09211,45.0
+7650-,7650,-,Strada Seceratorilor,0.15653,46.6
+7651+,7651,+,Strada Sapatorilor,0.23054,44.4
+7651-,7651,-,Strada Sapatorilor,0.09211,48.0
+7652+,7652,+,Strada Septimiu Albini,0.22803,38.6
+7652-,7652,-,Strada Septimiu Albini,0.27013,43.5
+7653+,7653,+,Strada Aurel Suciu,0.10866,43.0
+7653-,7653,-,Strada Aurel Suciu,0.18075,44.3
+7654+,7654,+,Strada Ariesului,0.204,41.3
+7654-,7654,-,Strada Ariesului,0.10866,47.0
+7655+,7655,+,Strada Zaharia Caracalechi,0.14906,37.0
+7655-,7655,-,Strada Zaharia Caracalechi,0.204,46.0
+7656+,7656,+,Strada Bistritei,0.08517,35.0
+7656-,7656,-,Strada Bistritei,0.14906,42.6
+7657+,7657,+,Aleea Slanic,0.05854,25.6
+7657-,7657,-,Aleea Slanic,0.1264,35.3
+7659+,7659,+,Bulevardul Nicolae Titulescu,0.0995,29.5
+7659-,7659,-,Bulevardul Nicolae Titulescu,0.04042,27.0
+7660+,7660,+,Strada Nicolae Pascaly,0.49069,20.7
+7660-,7660,-,Strada Nicolae Pascaly,0.10333,33.9
+7661+,7661,+,Strada Teodor Mihali,0.03271,20.0
+7661-,7661,-,Strada Teodor Mihali,0.4916,20.0
+7663+,7663,+,Strada Aurel Vlaicu (DN1C),0.20809,33.2
+7663-,7663,-,Strada Aurel Vlaicu (DN1C),0.19064,33.2
+7664+,7664,+,Strada \xcentre Lacuri,0.05407,30.100000000000005
+7664-,7664,-,Strada \xcentre Lacuri,0.02221,22.0
+7665+,7665,+,Calea Dorobantilor,0.09665,43.5
+7665-,7665,-,Calea Dorobantilor,0.05407,23.6
+7666+,7666,+,Strada Venus,0.1883,35.0
+7666-,7666,-,Strada Venus,0.09665,43.6
+7667+,7667,+,Strada Sarmisegetuza,0.19065,50.0
+7667-,7667,-,Strada Sarmisegetuza,0.1883,25.3
+7668+,7668,+,Strada Alexandru Vaida Voievod,0.21081,49.4
+7668-,7668,-,Strada Alexandru Vaida Voievod,0.31371,48.9
+7669+,7669,+,Aleea Slanic,0.03282,20.0
+7669-,7669,-,Aleea Slanic,0.12893,31.399999999999995
+7671+,7671,+,Strada Aurel Vlaicu (DN1C),0.14573,30.299999999999997
+7671-,7671,-,Strada Aurel Vlaicu (DN1C),0.08248,31.799999999999997
+7672+,7672,+,Calea Dorobantilor,0.04983,29.700000000000003
+7672-,7672,-,Calea Dorobantilor,0.14423,31.5
+7674+,7674,+,Piata Lucian Blaga,0.13126,29.5
+7674-,7674,-,Piata Lucian Blaga,0.04361,33.0
+7675+,7675,+,Strada Avram Iancu,0.3751,28.600000000000005
+7675-,7675,-,Strada Avram Iancu,0.07733,30.0
+7676+,7676,+,Strada Ion Creanga,0.52908,34.2
+7676-,7676,-,Strada Ion Creanga,0.28606,37.3
+7677+,7677,+,Strada Alexandru Borza,0.21392,43.6
+7677-,7677,-,Strada Alexandru Borza,0.26753,41.9
+7678+,7678,+,Strada Ceahlau,0.15394,40.3
+7678-,7678,-,Strada Ceahlau,0.21392,44.6
+7679+,7679,+,Strada Ciresilor,0.23168,34.8
+7679-,7679,-,Strada Ciresilor,0.15394,42.1
+7680+,7680,+,Strada Rene Descartes,0.12119,35.7
+7680-,7680,-,Strada Rene Descartes,0.23168,33.9
+7681+,7681,+,Strada Observatorului,0.05276,28.0
+7681-,7681,-,Strada Observatorului,0.17395,28.799999999999997
+7683-,7683,-,Strada Republicii,0.03513,27.600000000000005
+7684+,7684,+,Strada Fortaretei,0.04359,33.0
+7684-,7684,-,Strada Fortaretei,0.08249,31.0
+7686+,7686,+,Strada Universitatii,0.33777,37.7
+7686-,7686,-,Strada Universitatii,0.07146,34.0
+7687+,7687,+,Strada Kov\xe1cs Dezs\u0151,0.08855,44.0
+7687-,7687,-,Strada Kov\xe1cs Dezs\u0151,0.33777,48.1
+7688+,7688,+,Strada Aviator Badescu,0.16995,40.8
+7688-,7688,-,Strada Aviator Badescu,0.08855,50.0
+7689+,7689,+,Calea Turzii,0.04067,30.799999999999997
+7689-,7689,-,Calea Turzii,0.21057,34.1
+7690+,7690,+,Strada Lombului,0.22046,50.0
+7690-,7690,-,Strada Lombului,0.10518,43.6
+7691+,7691,+,Strada Salajului,0.21429,50.0
+7691-,7691,-,Strada Salajului,0.22046,48.9
+7692+,7692,+,Strada Livezeni,0.30337,50.0
+7692-,7692,-,Strada Livezeni,0.21429,50.0
+7693+,7693,+,Calea Corneliu Coposu,0.23446,50.0
+7693-,7693,-,Calea Corneliu Coposu,0.30337,50.0
+7694+,7694,+,Strada Banul Udrea,0.16686,50.0
+7694-,7694,-,Strada Banul Udrea,0.23446,50.0
+7695+,7695,+,Strada Olteniei,0.21608,50.0
+7695-,7695,-,Strada Olteniei,0.16686,50.0
+7696+,7696,+,Strada Munteniei,0.30388,45.1
+7696-,7696,-,Strada Munteniei,0.21608,50.0
+7697+,7697,+,Strada Maiakovski,0.1403,41.0
+7697-,7697,-,Strada Maiakovski,0.15285,38.0
+7698+,7698,+,Strada Fabricii De Chibrituri,0.34374,43.8
+7698-,7698,-,Strada Fabricii De Chibrituri,0.20332,41.6
+7699+,7699,+,Strada Mecanicilor,0.24306,35.4
+7699-,7699,-,Strada Mecanicilor,0.28072,42.2
+7700+,7700,+,Strada Fericirii,0.13921,39.6
+7700-,7700,-,Strada Fericirii,0.108,41.0
+7701+,7701,+,Strada David Prodan,0.33827,43.2
+7701-,7701,-,Strada David Prodan,0.13921,42.9
+7702+,7702,+,Strada Crisan,0.30541,37.3
+7702-,7702,-,Strada Crisan,0.33827,43.5
+7703+,7703,+,Strada Tipografiei,0.11713,28.799999999999997
+7704+,7704,+,Strada Octavian Iosif,0.1069,29.700000000000003
+7706+,7706,+,Piata Garii,0.31839,46.9
+7706-,7706,-,Piata Garii,0.03575,42.0
+7707+,7707,+,Strada Decebal,0.20743,50.0
+7707-,7707,-,Strada Decebal,0.3871,49.1
+7708+,7708,+,Strada Oasului,0.04428,30.0
+7708-,7708,-,Strada Oasului,0.14725,41.6
+7710+,7710,+,Strada Horea,0.07263,30.600000000000005
+7710-,7710,-,Strada Horea,0.03757,30.0
+7711+,7711,+,Strada Caii Ferate,0.02621,33.0
+7711-,7711,-,Strada Caii Ferate,0.07555,37.7
+7713+,7713,+,Strada Caii Ferate,0.29599,38.3
+7713-,7713,-,Strada Caii Ferate,0.01013,30.0
+7714+,7714,+,Strada Garii,0.25861,48.9
+7714-,7714,-,Strada Garii,0.2912,38.4
+7715+,7715,+,Strada Nadasel,0.1813,49.8
+7715-,7715,-,Strada Nadasel,0.25861,45.8
+7716+,7716,+,Strada Gheorghe Asachi,0.20001,49.7
+7716-,7716,-,Strada Gheorghe Asachi,0.1813,48.3
+7717+,7717,+,Strada Spiru Haret,0.15896,45.5
+7717-,7717,-,Strada Spiru Haret,0.20001,49.0
+7718+,7718,+,Strada Maramuresului,0.34469,48.4
+7718-,7718,-,Strada Maramuresului,0.15896,48.3
+7719+,7719,+,Strada August Treboniu Laurian,0.19623,50.0
+7719-,7719,-,Strada August Treboniu Laurian,0.34469,48.1
+7720+,7720,+,Strada Iasomiei,0.14969,49.8
+7720-,7720,-,Strada Iasomiei,0.19623,50.0
+7721+,7721,+,Bulevardul Muncii,0.04739,45.9
+7721-,7721,-,Bulevardul Muncii,0.19709,48.7
+7723+,7723,+,Strada Oasului,0.36879,47.0
+7723-,7723,-,Strada Oasului,0.01937,45.0
+7724+,7724,+,Strada Fabricii,0.41005,49.5
+7724-,7724,-,Strada Fabricii,0.39401,46.9
+7725+,7725,+,Strada Voineasa,0.82854,50.0
+7725-,7725,-,Strada Voineasa,0.37782,48.1
+7726+,7726,+,Strada Fabricii De Zahar,0.45574,50.0
+7726-,7726,-,Strada Fabricii De Zahar,0.82854,50.0
+7727+,7727,+,Strada Silvaniei,0.91352,50.0
+7727-,7727,-,Strada Silvaniei,0.45574,50.0
+7728+,7728,+,Strada Voronet,1.02022,50.0
+7728-,7728,-,Strada Voronet,0.91352,50.0
+7729+,7729,+,Strada Grigore Ignat,4.49411,51.8
+7729-,7729,-,Strada Grigore Ignat,1.02022,50.0
+7730-,7730,-,DN1C,4.55431,55.29999999999999
+7732+,7732,+,Calea Manastur,0.20394,38.2
+7732-,7732,-,Calea Manastur,0.13695,44.0
+7733+,7733,+,Strada Calvaria,0.33468,45.6
+7733-,7733,-,Strada Calvaria,0.11714,47.6
+7734+,7734,+,Strada Sesului,0.42143,47.7
+7734-,7734,-,Strada Sesului,0.33468,49.7
+7735+,7735,+,Strada Pandurilor,0.32922,49.9
+7735-,7735,-,Strada Pandurilor,0.42143,49.9
+7736+,7736,+,Splaiul Independentei,0.03921,47.0
+7736-,7736,-,Splaiul Independentei,0.36843,50.0
+7738+,7738,+,Strada Pandurilor,0.31344,10.0
+7738-,7738,-,Strada Pandurilor,0.05351,10.0
+7739+,7739,+,Strada Plopilor,0.17563,42.8
+7739-,7739,-,Strada Plopilor,0.25992,10.0
+7740+,7740,+,Strada Garibaldi,0.51171,28.899999999999995
+7740-,7740,-,Strada Garibaldi,0.17563,25.7
+7741+,7741,+,Strada George Cosbuc,0.30359,40.1
+7741-,7741,-,Strada George Cosbuc,0.51171,29.0
+7742+,7742,+,Piata Closca Si Crisan,0.4848,40.8
+7742-,7742,-,Piata Closca Si Crisan,0.30359,30.100000000000005
+7743+,7743,+,Strada Arany J\xe1nos,0.03915,34.0
+7743-,7743,-,Strada Arany J\xe1nos,0.4848,34.7
+7744+,7744,+,Strada Emil Isac,0.01266,33.0
+7744-,7744,-,Strada Emil Isac,0.05182,19.0
+7746+,7746,+,Strada Izlazului,0.17098,39.0
+7746-,7746,-,Strada Izlazului,0.06127,34.6
+7747+,7747,+,Strada Ion Mester,0.19613,41.4
+7747-,7747,-,Strada Ion Mester,0.12772,40.8
+7748+,7748,+,Strada Almasului,0.16441,41.4
+7748-,7748,-,Strada Almasului,0.19613,41.8
+7749+,7749,+,Calea Manastur,0.13306,40.1
+7749-,7749,-,Calea Manastur,0.27627,41.3
+7751+,7751,+,Bulevardul Muncii,0.31321,42.5
+7751-,7751,-,Bulevardul Muncii,0.02397,37.0
+7752+,7752,+,Strada Sobarilor,0.81317,48.9
+7752-,7752,-,Strada Sobarilor,0.28341,48.1
+7753+,7753,+,Strada Campina,0.19911,30.0
+7753-,7753,-,Strada Campina,0.78642,48.3
+7754+,7754,+,Strada Bobalnei,0.10117,30.0
+7754-,7754,-,Strada Bobalnei,0.19911,20.0
+7755+,7755,+,Strada Campul Painii,0.12947,30.0
+7755-,7755,-,Strada Campul Painii,0.14035,22.1
+7756+,7756,+,Strada Calan,0.13412,42.1
+7756-,7756,-,Strada Calan,0.1398,31.5
+7757+,7757,+,Strada Rovine,0.08609,37.8
+7757-,7757,-,Strada Rovine,0.11552,44.1
+7758+,7758,+,Strada Bucuresti,0.09969,37.9
+7758-,7758,-,Strada Bucuresti,0.08609,40.3
+7759+,7759,+,Strada Lacul Rosu,0.11656,38.3
+7759-,7759,-,Strada Lacul Rosu,0.09969,38.6
+7760+,7760,+,Strada Ciocarliei,0.0479,34.0
+7760-,7760,-,Strada Ciocarliei,0.11656,37.9
+7761+,7761,+,Strada Fabricii De Zahar,0.13004,35.8
+7761-,7761,-,Strada Fabricii De Zahar,0.0479,37.0
+7762+,7762,+,Strada Aurel Vlaicu (DN1C),0.0485,33.5
+7762-,7762,-,Strada Aurel Vlaicu (DN1C),0.21845,35.1
+7764+,7764,+,Calea Motilor,0.13912,46.0
+7764-,7764,-,Calea Motilor,0.04467,40.0
+7765+,7765,+,Strada Piezisa,0.41768,46.7
+7765-,7765,-,Strada Piezisa,0.0359,40.0
+7766+,7766,+,Strada Dr. Iuliu Hatieganu,0.58732,34.3
+7766-,7766,-,Strada Dr. Iuliu Hatieganu,0.49616,40.1
+7767+,7767,+,Piata Lucian Blaga,0.02834,28.0
+7767-,7767,-,Piata Lucian Blaga,0.29246,28.700000000000003
+8944+,8944,+,Strada Emil Isac,0.29243,36.3
+8944-,8944,-,Strada Emil Isac,0.06417,34.9
+8945+,8945,+,Strada Regele Ferdinand,0.06331,38.0
+8945-,8945,-,Strada Regele Ferdinand,0.29157,33.0
+8947+,8947,+,Strada I. P. Voitesti,0.14237,28.5
+8947-,8947,-,Strada I. P. Voitesti,0.10686,27.600000000000005
+8948+,8948,+,Strada Regele Ferdinand,0.01579,31.0
+8948-,8948,-,Strada Regele Ferdinand,0.18133,27.0
+8949+,8949,+,Strada Cuza Voda,0.01467,27.0
+8949-,8949,-,Strada Cuza Voda,0.15322,33.1
+8951+,8951,+,Strada Dacia,0.0734,34.0
+8951-,8951,-,Strada Dacia,0.05849,28.899999999999995
+8952+,8952,+,Piata Mihai Viteazul,0.14237,28.5
+8952-,8952,-,Piata Mihai Viteazul,0.0149,34.0
+8953+,8953,+,Strada Croitorilor,0.04473,29.0
+8953-,8953,-,Strada Croitorilor,0.14237,30.100000000000005
+8954+,8954,+,Strada Cuza Voda,0.01467,27.0
+8954-,8954,-,Strada Cuza Voda,0.05658,34.0
+8956+,8956,+,Strada I. P. Voitesti,0.07686,25.9
+8956-,8956,-,Strada I. P. Voitesti,0.03381,28.0
+8957+,8957,+,Strada Frederic Ioliot Curie,0.16857,36.7
+8957-,8957,-,Strada Frederic Ioliot Curie,0.04531,29.700000000000003
+8958+,8958,+,Strada Brassai S\xe1muel,0.03311,37.0
+8958-,8958,-,Strada Brassai S\xe1muel,0.16857,34.7
+8959+,8959,+,Piata Avram Iancu,0.04873,31.299999999999997
+8959-,8959,-,Piata Avram Iancu,0.08184,27.299999999999997
+8961+,8961,+,Strada Caii Ferate,0.17767,44.2
+8961-,8961,-,Strada Caii Ferate,0.10136,50.0
+8962+,8962,+,Strada Spitalului,0.20667,39.7
+8962-,8962,-,Strada Spitalului,0.0763,50.0
+8963+,8963,+,Strada Burebista,0.14252,35.7
+8963-,8963,-,Strada Burebista,0.24247,38.6
+8964+,8964,+,Strada Haiducului,0.09785,37.0
+8964-,8964,-,Strada Haiducului,0.10671,34.7
+8965+,8965,+,Strada David Prodan,0.20705,36.0
+8965-,8965,-,Strada David Prodan,0.09785,29.0
+8966+,8966,+,Strada Emil Petrovici,0.1868,36.8
+8966-,8966,-,Strada Emil Petrovici,0.20705,30.0
+8967+,8967,+,Strada Closca,0.13597,38.9
+8968+,8968,+,Strada Dacia,0.01846,34.0
+8970+,8970,+,Bulevardul Nicolae Titulescu,0.13699,30.799999999999997
+8970-,8970,-,Bulevardul Nicolae Titulescu,0.03973,36.7
+8971+,8971,+,Strada Zr\xednyi Mikl\xf3s,0.09866,42.0
+8971-,8971,-,Strada Zr\xednyi Mikl\xf3s,0.09725,43.1
+8972+,8972,+,Strada Mihai Veliciu,0.19013,45.2
+8972-,8972,-,Strada Mihai Veliciu,0.09866,46.0
+8973+,8973,+,Strada Vasile Lupu,0.13827,44.2
+8973-,8973,-,Strada Vasile Lupu,0.19013,46.0
+8974+,8974,+,Strada Barbu Delavrancea,0.15573,38.0
+8974-,8974,-,Strada Barbu Delavrancea,0.13827,38.3
+8975+,8975,+,Strada Axente Sever,0.11082,44.0
+8975-,8975,-,Strada Axente Sever,0.15573,43.1
+8976+,8976,+,Strada Constantin Brancoveanu,0.23368,45.1
+8976-,8976,-,Strada Constantin Brancoveanu,0.11082,46.0
+8977+,8977,+,Strada Valer Moldovan,0.1298,44.0
+8977-,8977,-,Strada Valer Moldovan,0.23368,45.1
+8978+,8978,+,Strada Malinului,0.19158,39.3
+8978-,8978,-,Strada Malinului,0.1298,44.0
+8979+,8979,+,Strada Septimiu Albini,0.44532,39.3
+8979-,8979,-,Strada Septimiu Albini,0.19158,34.9
+8980+,8980,+,Strada Fagului,0.1776,39.3
+8980-,8980,-,Strada Fagului,0.44532,36.1
+8981+,8981,+,Strada Antonio Gaudi,0.08601,44.0
+8981-,8981,-,Strada Antonio Gaudi,0.26361,43.5
+8983+,8983,+,Calea Turzii,0.35027,41.9
+8983-,8983,-,Calea Turzii,0.03876,38.0
+8984+,8984,+,Strada Adrian Marino,0.12613,46.8
+8984-,8984,-,Strada Adrian Marino,0.31483,45.5
+8985+,8985,+,Strada Erkel Ferenc,0.27391,46.7
+8985-,8985,-,Strada Erkel Ferenc,0.12613,46.4
+8986+,8986,+,Strada Pompiliu Teodor,0.14129,48.8
+8986-,8986,-,Strada Pompiliu Teodor,0.27391,46.0
+8987+,8987,+,Strada Costache Negri,0.28403,33.6
+8987-,8987,-,Strada Costache Negri,0.14129,47.3
+8988+,8988,+,Strada Trifoiului,0.0177,20.0
+8988-,8988,-,Strada Trifoiului,0.30174,39.9
+8990+,8990,+,Strada Trifoiului,0.1096,30.0
+8990-,8990,-,Strada Trifoiului,0.02168,20.0
+8991+,8991,+,Strada Artarului,0.44199,30.0
+8991-,8991,-,Strada Artarului,0.08792,20.0
+8992+,8992,+,Strada Becas,0.37547,29.899999999999995
+8992-,8992,-,Strada Becas,0.44199,20.0
+8993+,8993,+,Strada Alverna,0.15713,29.700000000000003
+8993-,8993,-,Strada Alverna,0.37547,23.3
+8994+,8994,+,Strada Nucului,0.17141,30.0
+8994-,8994,-,Strada Nucului,0.15713,30.0
+8995+,8995,+,Strada Constantin Brancusi,0.02355,20.0
+8995-,8995,-,Strada Constantin Brancusi,0.19497,29.700000000000003
+8997+,8997,+,Aleea Slanic,0.16185,28.200000000000003
+8997-,8997,-,Aleea Slanic,0.04123,26.1
+8998+,8998,+,Aleea Herculane,0.18086,30.0
+8998-,8998,-,Aleea Herculane,0.10331,20.0
+8999+,8999,+,Aleea Borsec,0.15415,30.0
+8999-,8999,-,Aleea Borsec,0.18086,20.0
+9000+,9000,+,Strada Bizusa,0.10939,30.0
+9000-,9000,-,Strada Bizusa,0.15415,20.0
+9001+,9001,+,Aleea Unirii,0.22019,30.0
+9001-,9001,-,Aleea Unirii,0.10939,20.0
+9002+,9002,+,Aleea Snagov,0.05158,30.0
+9002-,9002,-,Aleea Snagov,0.22019,20.0
+9003+,9003,+,Aleea Detunata,0.04966,30.0
+9003-,9003,-,Aleea Detunata,0.05158,20.0
+9004+,9004,+,Drumul Pepiniera,0.03219,38.0
+9004-,9004,-,Drumul Pepiniera,0.12663,26.0
+9006+,9006,+,Aleea Slanic,0.38161,37.8
+9006-,9006,-,Aleea Slanic,0.04118,20.0
+9007+,9007,+,Aleea Herculane,0.21542,33.2
+9007-,9007,-,Aleea Herculane,0.34878,41.8
+9008+,9008,+,Drumul Pepiniera,0.01258,20.0
+9008-,9008,-,Drumul Pepiniera,0.22801,41.3
+9010+,9010,+,Strada Paul Ioan,0.48068,33.2
+9010-,9010,-,Strada Paul Ioan,0.10023,36.0
+9011+,9011,+,Strada Miraslau,0.3403,39.5
+9011-,9011,-,Strada Miraslau,0.38044,31.5
+9012+,9012,+,Strada Iacob Bologa,0.08059,46.4
+9012-,9012,-,Strada Iacob Bologa,0.32456,41.0
+9013+,9013,+,Strada Bihorului,0.04974,46.0
+9013-,9013,-,Strada Bihorului,0.08059,46.0
+9014+,9014,+,Strada Buzau,0.08757,44.3
+9014-,9014,-,Strada Buzau,0.13732,40.4
+9016+,9016,+,Strada Buzau,0.4285,43.0
+9016-,9016,-,Strada Buzau,0.01854,40.0
+9017+,9017,+,Strada Hateg,0.10201,46.5
+9017-,9017,-,Strada Hateg,0.40995,41.6
+9018+,9018,+,Strada Iancu De Hunedoara,0.1636,45.7
+9018-,9018,-,Strada Iancu De Hunedoara,0.10201,41.4
+9019+,9019,+,Piata 14 Iulie,0.12274,47.6
+9019-,9019,-,Piata 14 Iulie,0.28635,43.4
+9021+,9021,+,Strada George Enescu,0.10277,45.8
+9021-,9021,-,Strada George Enescu,0.02089,46.0
+9022+,9022,+,Strada Sigismund Toduta,0.0813,45.3
+9022-,9022,-,Strada Sigismund Toduta,0.08188,46.0
+9023+,9023,+,Strada \u0162ebei,0.25265,48.0
+9023-,9023,-,Strada \u0162ebei,0.08281,41.5
+9024+,9024,+,Strada Ion Ghica,0.33973,44.9
+9024-,9024,-,Strada Ion Ghica,0.25265,47.1
+9025+,9025,+,Piata Closca Si Crisan,0.01962,32.9
+9025-,9025,-,Piata Closca Si Crisan,0.35862,43.5
+9026+,9026,+,Strada Sinaia,0.12427,50.0
+9026-,9026,-,Strada Sinaia,0.40514,28.799999999999997
+9028+,9028,+,Piata 14 Iulie,0.16186,36.3
+9028-,9028,-,Piata 14 Iulie,0.02788,30.799999999999997
+9029+,9029,+,Bulevardul 1 Decembrie 1918,0.12225,28.0
+9029-,9029,-,Bulevardul 1 Decembrie 1918,0.12851,22.8
+9030+,9030,+,Strada G. Gheorghe Pomut,0.04588,33.0
+9030-,9030,-,Strada G. Gheorghe Pomut,0.12225,28.0
+9031+,9031,+,Splaiul Independentei,0.03747,31.600000000000005
+9031-,9031,-,Splaiul Independentei,0.08336,28.899999999999995
+9033+,9033,+,Strada Alexandru Vlahuta,0.0943,45.8
+9033-,9033,-,Strada Alexandru Vlahuta,0.02611,28.0
+9034+,9034,+,Strada Garibaldi,0.00847,46.0
+9034-,9034,-,Strada Garibaldi,0.11686,32.2
+9035+,9035,+,Strada Sigismund Toduta,0.05495,45.0
+9035-,9035,-,Strada Sigismund Toduta,0.08506,31.200000000000003
+9036+,9036,+,Strada Octavian Goga,0.02634,46.0
+9036-,9036,-,Strada Octavian Goga,0.08458,36.6
+9037+,9037,+,Piata 14 Iulie,0.08281,44.8
+9037-,9037,-,Piata 14 Iulie,0.0813,46.3
+9039+,9039,+,Calea Manastur,0.10545,46.4
+9039-,9039,-,Calea Manastur,0.03518,50.0
+9040+,9040,+,Strada Paraului,0.0523,40.0
+9040-,9040,-,Strada Paraului,0.07942,44.4
+9041+,9041,+,Strada Almasului,0.14307,41.6
+9041-,9041,-,Strada Almasului,0.0523,37.4
+9042+,9042,+,Strada Emil Cioran,0.11783,43.0
+9042-,9042,-,Strada Emil Cioran,0.14307,39.8
+9043+,9043,+,Strada Ion Mester,0.15774,41.8
+9043-,9043,-,Strada Ion Mester,0.11783,40.0
+9044+,9044,+,Strada Izlazului,0.30225,34.6
+9044-,9044,-,Strada Izlazului,0.20261,38.9
+9045+,9045,+,Strada Mehedinti,0.1131,49.7
+9045-,9045,-,Strada Mehedinti,0.25546,35.0
+9046+,9046,+,Aleea Balea,0.4413,36.6
+9046-,9046,-,Aleea Balea,0.14963,50.0
+9047+,9047,+,Strada Eugen Lovinescu,0.30258,31.399999999999995
+9047-,9047,-,Strada Eugen Lovinescu,0.40478,35.7
+9048+,9048,+,Strada M\xf3ricz Zsigmond,0.16103,48.7
+9048-,9048,-,Strada M\xf3ricz Zsigmond,0.30258,31.399999999999995
+9049-,9049,-,Strada Pavel Dan,0.16103,48.7
+9053+,9053,+,Strada Taietura Turcului,0.33487,44.4
+9053-,9053,-,Strada Taietura Turcului,0.05942,38.8
+9054+,9054,+,Strada V. Carlova,0.40571,50.0
+9054-,9054,-,Strada V. Carlova,0.27544,49.5
+9055+,9055,+,Strada Radauti,0.25905,50.0
+9055-,9055,-,Strada Radauti,0.40571,50.0
+9056+,9056,+,Strada Buhusi,0.13445,50.0
+9056-,9056,-,Strada Buhusi,0.25905,50.0
+9057+,9057,+,Strada 11 Octombrie,0.2709,47.0
+9057-,9057,-,Strada 11 Octombrie,0.13445,50.0
+9058+,9058,+,Strada Magaziei,0.16387,42.5
+9058-,9058,-,Strada Magaziei,0.2709,46.3
+9059+,9059,+,Strada Mecanicilor,0.02787,34.8
+9059-,9059,-,Strada Mecanicilor,0.18988,37.5
+9061+,9061,+,Strada Mecanicilor,0.63631,41.6
+9061-,9061,-,Strada Mecanicilor,0.026,33.5
+9062+,9062,+,Strada Dragalina,0.04019,33.0
+9064+,9064,+,Calea Corneliu Coposu,0.07937,31.600000000000005
+9064-,9064,-,Calea Corneliu Coposu,0.05415,30.0
+9065+,9065,+,Strada Maramuresului,0.04637,28.0
+9065-,9065,-,Strada Maramuresului,0.0716,33.0
+9067+,9067,+,Strada Giordano Bruno,0.14108,35.4
+9067-,9067,-,Strada Giordano Bruno,0.05311,32.6
+9068+,9068,+,Strada Codrului,0.17288,38.9
+9068-,9068,-,Strada Codrului,0.08796,40.0
+9069+,9069,+,Strada Senina,0.16857,40.2
+9069-,9069,-,Strada Senina,0.17288,41.0
+9070+,9070,+,Strada Alexandru Papiu Ilarian,0.14304,46.0
+9070-,9070,-,Strada Alexandru Papiu Ilarian,0.16857,39.1
+9071+,9071,+,Strada Dragos Voda,0.36823,49.5
+9071-,9071,-,Strada Dragos Voda,0.14304,44.0
+9072+,9072,+,Strada Vrancea,0.39893,36.2
+9072-,9072,-,Strada Vrancea,0.36823,48.5
+9073+,9073,+,Strada Calugareni,0.35233,49.7
+9073-,9073,-,Strada Calugareni,0.39893,36.0
+9074+,9074,+,Strada Oasului,0.0368,47.0
+9074-,9074,-,Strada Oasului,0.38914,44.3
+9076+,9076,+,Strada Caii Ferate,0.25982,30.0
+9076-,9076,-,Strada Caii Ferate,0.06028,20.0
+9077+,9077,+,Strada Spitalului,0.22592,30.0
+9077-,9077,-,Strada Spitalului,0.19954,30.0
+9078+,9078,+,Strada Iuliu Coroianu,0.09115,20.0
+9078-,9078,-,Strada Iuliu Coroianu,0.22592,30.0
+9079+,9079,+,Strada Haiducului,0.18806,20.0
+9079-,9079,-,Strada Haiducului,0.09115,29.700000000000003
+9080+,9080,+,Strada Daniil Barceanu,0.049,21.2
+9080-,9080,-,Strada Daniil Barceanu,0.18806,27.5
+9081+,9081,+,Strada Emil Petrovici,0.46149,33.6
+9081-,9081,-,Strada Emil Petrovici,0.049,37.6
+9082+,9082,+,Strada Decebal,0.0549,35.3
+9082-,9082,-,Strada Decebal,0.36822,36.9
+9084-,9084,-,Strada Decebal,0.01915,33.0
+9085-,9085,-,Strada Albert Einstein,0.149,34.0
+9086-,9086,-,Strada Horea (DN1F),0.08921,24.0
+9087+,9087,+,Strada D\xe1vid Ferenc,0.02894,28.0
+9087-,9087,-,Strada D\xe1vid Ferenc,0.17902,31.100000000000005
+9089+,9089,+,Calea Turzii,0.182,35.7
+9089-,9089,-,Calea Turzii,0.03778,29.0
+9090+,9090,+,Strada Dimitrie Cantemir,0.14614,44.1
+9090-,9090,-,Strada Dimitrie Cantemir,0.14421,34.0
+9091+,9091,+,Strada Dimitrie Bolintineanu,0.04375,44.0
+9091-,9091,-,Strada Dimitrie Bolintineanu,0.14614,50.0
+9092+,9092,+,Strada Andrei Muresanu,0.12169,41.0
+9092-,9092,-,Strada Andrei Muresanu,0.04375,41.0
+9093+,9093,+,Strada Iosif Vulcan,0.09259,20.0
+9093-,9093,-,Strada Iosif Vulcan,0.12169,38.0
+9094+,9094,+,Strada Barbu Delavrancea,0.10317,35.0
+9094-,9094,-,Strada Barbu Delavrancea,0.19577,25.4
+9096+,9096,+,Strada Milton Lehrer,0.34565,28.399999999999995
+9096-,9096,-,Strada Milton Lehrer,0.02404,47.0
+9097+,9097,+,Strada Zr\xednyi Mikl\xf3s,0.13303,20.0
+9097-,9097,-,Strada Zr\xednyi Mikl\xf3s,0.12378,31.399999999999995
+9098+,9098,+,Strada Dimitrie Cantemir,0.12973,20.0
+9098-,9098,-,Strada Dimitrie Cantemir,0.13303,20.0
+9099+,9099,+,Strada Dimitrie Bolintineanu,0.01834,20.0
+9099-,9099,-,Strada Dimitrie Bolintineanu,0.12973,20.0
+9100+,9100,+,Strada Brasov,0.02833,20.0
+9100-,9100,-,Strada Brasov,0.04668,20.0
+9102+,9102,+,Strada Constantin Brancusi,0.16608,34.6
+9102-,9102,-,Strada Constantin Brancusi,0.08538,32.8
+9103+,9103,+,Strada Ion Budai Deleanu,0.11112,38.1
+9103-,9103,-,Strada Ion Budai Deleanu,0.08069,37.0
+9104+,9104,+,Strada Brasov,0.01673,33.4
+9104-,9104,-,Strada Brasov,0.12785,36.0
+9106+,9106,+,Piata Ion Agarbiceanu,0.19181,24.3
+9106-,9106,-,Piata Ion Agarbiceanu,0.0324,39.0
+9107+,9107,+,Strada Eugen Brote,0.11286,20.0
+9107-,9107,-,Strada Eugen Brote,0.1594,22.7
+9108+,9108,+,Strada Titu Maiorescu,0.09014,20.0
+9108-,9108,-,Strada Titu Maiorescu,0.11286,20.0
+9109+,9109,+,Strada A. D. Xenopol,0.0235,20.0
+9109-,9109,-,Strada A. D. Xenopol,0.11365,21.5
+9111+,9111,+,Strada A. D. Xenopol,0.15526,20.0
+9111-,9111,-,Strada A. D. Xenopol,0.04489,30.0
+9112+,9112,+,Strada Paltinis,0.15172,20.0
+9112-,9112,-,Strada Paltinis,0.11037,30.0
+9113+,9113,+,Strada Stejarului,0.07876,20.0
+9113-,9113,-,Strada Stejarului,0.15172,30.0
+9114+,9114,+,Strada Fagului,0.11576,20.0
+9114-,9114,-,Strada Fagului,0.19453,30.0
+9116+,9116,+,Splaiul Independentei,0.18975,33.9
+9116-,9116,-,Splaiul Independentei,0.0602,34.0
+9117+,9117,+,Strada Stadion,0.10229,33.3
+9117-,9117,-,Strada Stadion,0.12954,35.0
+9118+,9118,+,Strada Cardinal Iuliu Hossu,0.22531,36.2
+9118-,9118,-,Strada Cardinal Iuliu Hossu,0.10229,31.600000000000005
+9119+,9119,+,Calea Motilor,0.05016,32.7
+9119-,9119,-,Calea Motilor,0.27548,29.600000000000005
+9121-,9121,-,Strada Eremia Grigorescu,0.02178,20.0
+9122-,9122,-,Strada Milcov,0.14498,20.0
+9123-,9123,-,Strada Alexandru Vlahuta,0.12173,34.4
+9125+,9125,+,Strada Eremia Grigorescu,0.15313,29.0
+9126+,9126,+,Strada Milcov,0.06529,30.0
+9127+,9127,+,Strada Octavian Goga,0.05147,30.0
+9129+,9129,+,Strada Traian,0.17267,35.1
+9129-,9129,-,Strada Traian,0.12348,40.4
+9130+,9130,+,Strada Lalelelor,0.02446,40.0
+9130-,9130,-,Strada Lalelelor,0.09025,38.9
+9132+,9132,+,Strada Anton Pann,0.14061,47.0
+9132-,9132,-,Strada Anton Pann,0.02693,45.0
+9133+,9133,+,Strada Izei,0.10837,44.6
+9133-,9133,-,Strada Izei,0.11368,44.6
+9134+,9134,+,Strada Paris,0.25518,44.4
+9134-,9134,-,Strada Paris,0.10837,43.0
+9135+,9135,+,Strada Comsa,0.17656,41.1
+9135-,9135,-,Strada Comsa,0.25518,46.0
+9136+,9136,+,Strada Gorunului,0.29871,40.3
+9136-,9136,-,Strada Gorunului,0.18576,43.1
+9137+,9137,+,Strada Iazului,0.21646,45.1
+9137-,9137,-,Strada Iazului,0.27944,44.2
+9138+,9138,+,Strada Lacul Rosu,0.0804,43.0
+9138-,9138,-,Strada Lacul Rosu,0.21646,44.5
+9139+,9139,+,Strada Fabricii,0.07569,34.2
+9139-,9139,-,Strada Fabricii,0.1561,36.7
+9141+,9141,+,Strada Lalelelor,0.09507,37.9
+9141-,9141,-,Strada Lalelelor,0.03726,40.0
+9142+,9142,+,Strada Anton Pann,0.04742,41.0
+9142-,9142,-,Strada Anton Pann,0.08864,42.9
+9144+,9144,+,Strada Brasov,0.01718,33.4
+9144-,9144,-,Strada Brasov,0.01046,33.0
+9145+,9145,+,Strada Amos Francu,0.05207,36.0
+9145-,9145,-,Strada Amos Francu,0.00671,33.0
+9146-,9146,-,Strada Alexandru Bohatiel,0.05207,35.0
+9147-,9147,-,Strada Moise Nicoara,0.08062,26.600000000000005
+9149+,9149,+,Bulevardul 21 Decembrie 1989,0.16582,27.399999999999995
+9149-,9149,-,Bulevardul 21 Decembrie 1989,0.01568,22.0
+9150+,9150,+,Strada Arges,0.08312,32.5
+9150-,9150,-,Strada Arges,0.02735,20.0
+9151+,9151,+,Strada Nicolae Balcescu,0.17596,38.0
+9151-,9151,-,Strada Nicolae Balcescu,0.08312,34.2
+9152+,9152,+,Strada Ploiesti,0.0928,40.0
+9152-,9152,-,Strada Ploiesti,0.17596,39.0
+9153+,9153,+,Strada Somesului,0.02797,40.0
+9153-,9153,-,Strada Somesului,0.0928,31.0
+9154+,9154,+,Strada Gheorghe Lazar,0.19682,38.6
+9154-,9154,-,Strada Gheorghe Lazar,0.02797,32.0
+9155+,9155,+,Strada Bucuresti,0.1614,31.200000000000003
+9155-,9155,-,Strada Bucuresti,0.19682,33.4
+9156+,9156,+,Strada Porumbeilor,0.0479,38.0
+9156-,9156,-,Strada Porumbeilor,0.1614,39.0
+9157+,9157,+,Strada Marasesti,0.18669,46.7
+9157-,9157,-,Strada Marasesti,0.0479,40.0
+9158+,9158,+,Strada Vaslui,0.12688,49.0
+9158-,9158,-,Strada Vaslui,0.18669,44.2
+9159+,9159,+,Strada Patriciu Barbu,0.18616,48.9
+9159-,9159,-,Strada Patriciu Barbu,0.12688,48.0
+9160+,9160,+,Strada Rasaritului,0.03548,42.0
+9160-,9160,-,Strada Rasaritului,0.18616,47.6
+9161+,9161,+,Strada Campul Painii,0.03589,38.0
+9161-,9161,-,Strada Campul Painii,0.07138,36.5
+9163+,9163,+,Strada Paris,0.09579,34.0
+9163-,9163,-,Strada Paris,0.04647,39.0
+9164+,9164,+,Piata 1 Mai,0.48484,43.2
+9164-,9164,-,Piata 1 Mai,0.04932,47.0
+9165+,9165,+,Strada Cosasilor,0.02617,43.0
+9165-,9165,-,Strada Cosasilor,0.48484,46.8
+9166+,9166,+,Strada Fabricii,0.25503,41.3
+9166-,9166,-,Strada Fabricii,0.05538,47.0
+9167+,9167,+,Strada Bulgarilor,0.23787,31.899999999999995
+9167-,9167,-,Strada Bulgarilor,0.22583,46.0
+9168+,9168,+,Strada Arad,0.11041,38.0
+9168-,9168,-,Strada Arad,0.23787,32.5
+9169+,9169,+,Strada Margaritarilor,0.02351,31.0
+9169-,9169,-,Strada Margaritarilor,0.13392,36.8
+9171+,9171,+,Strada Margaritarilor,0.14353,34.0
+9171-,9171,-,Strada Margaritarilor,0.06231,36.0
+9172+,9172,+,Strada Teilor,0.03335,37.0
+9172-,9172,-,Strada Teilor,0.08122,37.0
+9173+,9173,+,Strada Ghioceilor,0.03084,34.0
+9173-,9173,-,Strada Ghioceilor,0.0642,37.0
+9175+,9175,+,Strada Garoafelor,0.16435,34.7
+9175-,9175,-,Strada Garoafelor,0.05442,32.0
+9176+,9176,+,Strada Campina,0.05041,33.0
+9176-,9176,-,Strada Campina,0.16034,35.3
+9178+,9178,+,Strada Fabricii,0.11431,34.2
+9178-,9178,-,Strada Fabricii,0.02073,34.0
+9179+,9179,+,Aleea Budai Nagy Antal,0.20257,46.0
+9179-,9179,-,Aleea Budai Nagy Antal,0.09357,45.9
+9180+,9180,+,Strada Bobalnei,0.12658,50.0
+9180-,9180,-,Strada Bobalnei,0.24252,47.7
+9181+,9181,+,Strada Teilor,0.08815,50.0
+9181-,9181,-,Strada Teilor,0.08663,48.7
+9182+,9182,+,Strada Ghioceilor,0.29919,43.6
+9182-,9182,-,Strada Ghioceilor,0.08815,50.0
+9183+,9183,+,Strada Fabricii De Zahar,0.08283,39.8
+9183-,9183,-,Strada Fabricii De Zahar,0.38202,45.6
+9185+,9185,+,Strada Fabricii De Zahar,0.14875,44.6
+9185-,9185,-,Strada Fabricii De Zahar,0.06201,46.2
+9186+,9186,+,Strada Viorelelor,0.75614,42.9
+9186-,9186,-,Strada Viorelelor,0.08674,48.0
+9187+,9187,+,Strada Beiusului,0.25112,41.1
+9187-,9187,-,Strada Beiusului,0.75614,46.2
+9188+,9188,+,Strada Blajului,0.11976,42.7
+9188-,9188,-,Strada Blajului,0.25112,41.3
+9189+,9189,+,Strada Branului,0.14021,37.8
+9189-,9189,-,Strada Branului,0.25998,41.8
+9191+,9191,+,Strada Morii,0.1372,10.0
+9191-,9191,-,Strada Morii,0.03503,10.0
+9192+,9192,+,Strada Vidrei,0.23646,10.0
+9192-,9192,-,Strada Vidrei,0.10216,10.0
+9193+,9193,+,Strada Plevnei,0.24602,37.0
+9193-,9193,-,Strada Plevnei,0.23646,10.0
+9194+,9194,+,Strada Traian Vuia,0.01334,37.0
+9194-,9194,-,Strada Traian Vuia,0.25936,27.5
+9196+,9196,+,Strada Fabricii,0.36775,36.6
+9196-,9196,-,Strada Fabricii,0.05275,32.2
+9197+,9197,+,Strada Simion Musat,0.15438,38.5
+9197-,9197,-,Strada Simion Musat,0.11146,38.1
+9198+,9198,+,Strada Banilor,0.05678,36.1
+9198-,9198,-,Strada Banilor,0.15438,35.3
+9199+,9199,+,Strada Teleorman,0.08799,37.7
+9199-,9199,-,Strada Teleorman,0.05678,34.8
+9200+,9200,+,Strada Ialomitei,0.27558,22.7
+9200-,9200,-,Strada Ialomitei,0.11741,36.7
+9201+,9201,+,Strada Anina,0.07983,44.0
+9201-,9201,-,Strada Anina,0.24843,31.399999999999995
+9202+,9202,+,Strada Cernei,0.1552,39.3
+9202-,9202,-,Strada Cernei,0.07983,50.0
+9203+,9203,+,Strada Tribunul Vladutiu,0.3508,34.9
+9203-,9203,-,Strada Tribunul Vladutiu,0.20496,40.4
+9204+,9204,+,Strada Campina,0.11676,37.0
+9204-,9204,-,Strada Campina,0.41781,37.3
+9206+,9206,+,Strada Fabricii De Zahar,0.1343,34.5
+9206-,9206,-,Strada Fabricii De Zahar,0.02578,30.0
+9207+,9207,+,Strada Teleorman,0.0964,36.6
+9207-,9207,-,Strada Teleorman,0.10352,35.2
+9208+,9208,+,Strada Dambovitei,0.10936,37.5
+9208-,9208,-,Strada Dambovitei,0.12456,33.4
+9209+,9209,+,Strada Aurel Vlaicu (DN1C),0.11347,33.8
+9209-,9209,-,Strada Aurel Vlaicu (DN1C),0.24048,33.3
+9211+,9211,+,Strada Teodor Mihali,0.18543,35.2
+9211-,9211,-,Strada Teodor Mihali,0.04839,33.0
+9212+,9212,+,Strada \xcentre Lacuri,0.12175,37.0
+9212-,9212,-,Strada \xcentre Lacuri,0.25879,36.0
+9214+,9214,+,Strada \xcentre Lacuri,0.22068,30.0
+9214-,9214,-,Strada \xcentre Lacuri,0.10622,20.0
+9215+,9215,+,Strada Siretului,0.18662,42.0
+9215-,9215,-,Strada Siretului,0.11446,20.0
+9216+,9216,+,Strada Oltului,0.14547,41.8
+9216-,9216,-,Strada Oltului,0.18662,44.3
+9217+,9217,+,Strada Tulcea,0.36161,39.6
+9217-,9217,-,Strada Tulcea,0.14547,41.2
+9218+,9218,+,Strada Jiului,0.19513,35.1
+9218-,9218,-,Strada Jiului,0.36161,40.6
+9219+,9219,+,Strada Harghita,0.2346,30.0
+9219-,9219,-,Strada Harghita,0.19513,37.4
+9220+,9220,+,Strada Mesterul Manole,0.1009,32.0
+9220-,9220,-,Strada Mesterul Manole,0.2346,33.0
+9221+,9221,+,Strada Ioan Oarga,0.09315,33.0
+9223+,9223,+,Strada Teodor Mihali,0.19668,32.7
+9223-,9223,-,Strada Teodor Mihali,0.03873,27.0
+9224+,9224,+,Strada Crisului,0.07823,20.0
+9224-,9224,-,Strada Crisului,0.15794,38.9
+9225+,9225,+,Strada Muresului,0.12559,20.0
+9225-,9225,-,Strada Muresului,0.07823,30.0
+9226+,9226,+,Strada Oltului,0.05895,20.0
+9226-,9226,-,Strada Oltului,0.12559,30.0
+9227+,9227,+,Strada Sarmisegetuza,0.07367,20.0
+9227-,9227,-,Strada Sarmisegetuza,0.13263,30.0
+9229+,9229,+,Strada Dambovitei,0.20678,37.3
+9229-,9229,-,Strada Dambovitei,0.02386,35.0
+9230+,9230,+,Strada Mesterul Manole,0.97477,44.9
+9230-,9230,-,Strada Mesterul Manole,0.26474,36.5
+9231+,9231,+,Baile Someseni,1.12227,49.1
+9231-,9231,-,Baile Someseni,0.94171,44.1
+9232+,9232,+,Strada Mos Ion Roata,1.2388,44.2
+9232-,9232,-,Strada Mos Ion Roata,1.12227,50.0
+9233+,9233,+,DJ505S,0.09532,38.0
+9233-,9233,-,DJ505S,1.33412,42.1
+9234+,9234,+,Calea Someseni,1.00781,37.4
+9234-,9234,-,Calea Someseni,0.09137,37.0
+9235+,9235,+,Strada Henri Coanda,0.65114,85.5
+9235-,9235,-,Strada Henri Coanda,0.91643,39.5
+9236-,9236,-,DN1N,0.71683,82.8
+9239+,9239,+,Calea Someseni,1.30412,30.399999999999995
+9239-,9239,-,Calea Someseni,0.07089,36.0
+9240+,9240,+,DN1N,0.05535,90.0
+9240-,9240,-,DN1N,1.29374,33.7
+9242+,9242,+,Strada Fagului,0.76127,20.0
+9242-,9242,-,Strada Fagului,0.11946,20.0
+9243+,9243,+,Strada Antim Ivireanu,0.55908,20.0
+9243-,9243,-,Strada Antim Ivireanu,0.6418,20.0
+9244+,9244,+,Strada Theodor Pallady,0.46796,20.0
+9244-,9244,-,Strada Theodor Pallady,0.55908,20.0
+9245+,9245,+,Strada Voievodul Gelu,0.49546,25.2
+9245-,9245,-,Strada Voievodul Gelu,0.46796,20.0
+9246+,9246,+,Strada Remenyik S\xe1ndor,0.74949,20.4
+9246-,9246,-,Strada Remenyik S\xe1ndor,0.49546,36.1
+9247-,9247,-,Strada Soporului,0.74949,30.0
+9250+,9250,+,Calea Dorobantilor,0.18578,29.200000000000003
+9250-,9250,-,Calea Dorobantilor,0.04305,32.5
+9251+,9251,+,Strada General Traian Mosoiu,0.03287,36.0
+9251-,9251,-,Strada General Traian Mosoiu,0.14272,34.0
+9252+,9252,+,Strada Semenicului,0.05776,35.0
+9252-,9252,-,Strada Semenicului,0.03287,40.0
+9253+,9253,+,Strada Septimiu Albini,0.13258,34.8
+9253-,9253,-,Strada Septimiu Albini,0.08621,38.7
+9254+,9254,+,Strada Carbunarilor,0.05982,35.0
+9254-,9254,-,Strada Carbunarilor,0.16876,35.7
+9256+,9256,+,Strada Aurel Suciu,0.13859,36.9
+9256-,9256,-,Strada Aurel Suciu,0.04186,36.6
+9257+,9257,+,Strada Minerilor,0.10341,36.6
+9257-,9257,-,Strada Minerilor,0.09672,36.0
+9258+,9258,+,Bulevardul Nicolae Titulescu,0.19476,37.9
+9258-,9258,-,Bulevardul Nicolae Titulescu,0.15078,34.9
+9259+,9259,+,Strada Iugoslaviei,0.25344,28.0
+9259-,9259,-,Strada Iugoslaviei,0.15527,42.5
+9260+,9260,+,Strada Take Ionescu,0.23258,29.299999999999997
+9260-,9260,-,Strada Take Ionescu,0.25344,28.100000000000005
+9261+,9261,+,Strada Constantin Brancoveanu,0.16392,39.4
+9261-,9261,-,Strada Constantin Brancoveanu,0.23258,29.200000000000003
+9262+,9262,+,Strada Albac,0.24678,29.399999999999995
+9262-,9262,-,Strada Albac,0.16392,38.8
+9263+,9263,+,Strada Constantin Brancusi,0.0252,24.0
+9263-,9263,-,Strada Constantin Brancusi,0.27198,26.0
+9265+,9265,+,Strada Moise Nicoara,0.22395,29.299999999999997
+9265-,9265,-,Strada Moise Nicoara,0.0766,28.0
+9266+,9266,+,Strada Constantin Brancusi,0.26004,31.799999999999997
+9266-,9266,-,Strada Constantin Brancusi,0.14735,28.100000000000005
+9267-,9267,-,Strada Septimiu Albini,0.26004,31.899999999999995
+9268-,9268,-,Strada Ana Ipatescu,0.0998,50.0
+9269-,9269,-,Strada Diaconul Coresi,0.19275,50.0
+9271+,9271,+,Strada Septimiu Albini,0.11247,20.0
+9271-,9271,-,Strada Septimiu Albini,0.03476,20.0
+9272+,9272,+,Aleea Rasinari,0.18262,20.0
+9272-,9272,-,Aleea Rasinari,0.0777,20.0
+9273+,9273,+,Strada Padis,0.09382,20.0
+9273-,9273,-,Strada Padis,0.18262,20.0
+9274+,9274,+,Strada Diaconul Coresi,0.18318,20.0
+9274-,9274,-,Strada Diaconul Coresi,0.09382,20.0
+9275+,9275,+,Strada Liviu Rebreanu,0.0196,20.0
+9275-,9275,-,Strada Liviu Rebreanu,0.20279,19.9
+9277+,9277,+,Bulevardul Nicolae Titulescu,0.17803,35.3
+9277-,9277,-,Bulevardul Nicolae Titulescu,0.05934,25.0
+9278+,9278,+,Aleea Bizusa,0.13621,40.7
+9278-,9278,-,Aleea Bizusa,0.1376,40.1
+9279+,9279,+,Strada Heltai G\xe1sp\xe1r,0.12702,40.2
+9279-,9279,-,Strada Heltai G\xe1sp\xe1r,0.13621,39.9
+9280+,9280,+,Strada Crizantemelor,0.10736,37.0
+9280-,9280,-,Strada Crizantemelor,0.12702,38.3
+9281+,9281,+,Strada Albac,0.08649,38.9
+9281-,9281,-,Strada Albac,0.10736,35.3
+9282+,9282,+,Strada S. Stefan,0.11023,36.0
+9282-,9282,-,Strada S. Stefan,0.08649,36.5
+9283+,9283,+,Aleea Azuga,0.02628,38.0
+9283-,9283,-,Aleea Azuga,0.11023,37.0
+9284+,9284,+,Aleea Baisoara,0.0252,34.0
+9284-,9284,-,Aleea Baisoara,0.05149,35.9
+9286+,9286,+,Strada Liviu Rebreanu,0.3786,23.6
+9286-,9286,-,Strada Liviu Rebreanu,0.0252,34.0
+9287+,9287,+,Aleea Scarisoara,0.17718,20.0
+9287-,9287,-,Aleea Scarisoara,0.27635,36.9
+9288+,9288,+,Aleea Baita,0.06518,22.4
+9288-,9288,-,Aleea Baita,0.5137,30.299999999999997
+9289+,9289,+,Aleea Detunata,0.11271,28.0
+9289-,9289,-,Aleea Detunata,0.06518,27.100000000000005
+9291+,9291,+,Aleea Bizusa,0.02699,26.3
+9291-,9291,-,Aleea Bizusa,0.1397,30.200000000000003
+9292+,9292,+,Strada Liviu Rebreanu,0.30914,22.4
+9292-,9292,-,Strada Liviu Rebreanu,0.0758,40.0
+9293+,9293,+,Aleea Baisoara,0.09725,20.0
+9293-,9293,-,Aleea Baisoara,0.36966,22.1
+9294+,9294,+,Strada Henri Coanda,0.01012,39.0
+9294-,9294,-,Strada Henri Coanda,0.10284,20.0
+9295+,9295,+,Strada Bizusa,0.01333,38.0
+9295-,9295,-,Strada Bizusa,0.05131,20.0
+9297+,9297,+,Aleea Baisoara,0.48075,19.9
+9297-,9297,-,Aleea Baisoara,0.0252,19.0
+9298+,9298,+,Aleea Meses,0.36486,20.6
+9299+,9299,+,Strada Unirii,0.00755,46.0
+9301+,9301,+,Splaiul Independentei,0.15634,23.0
+9301-,9301,-,Splaiul Independentei,0.0221,33.0
+9302+,9302,+,Strada Stadion,0.11293,31.299999999999997
+9302-,9302,-,Strada Stadion,0.13424,35.3
+9303+,9303,+,Strada Ilie Macelaru,0.02305,27.0
+9303-,9303,-,Strada Ilie Macelaru,0.13599,35.0
+9305+,9305,+,Strada Uzinei Electrice,0.35713,37.7
+9305-,9305,-,Strada Uzinei Electrice,0.06174,36.4
+9306+,9306,+,Strada George Cosbuc,0.07434,36.0
+9306-,9306,-,Strada George Cosbuc,0.36973,40.8
+9308+,9308,+,Strada Aurel Suciu,0.08423,27.399999999999995
+9308-,9308,-,Strada Aurel Suciu,0.05206,33.6
+9309+,9309,+,Strada Artelor,0.20752,20.0
+9309-,9309,-,Strada Artelor,0.03217,35.0
+9310+,9310,+,Strada Fraternitatii,0.07025,31.0
+9310-,9310,-,Strada Fraternitatii,0.20752,25.9
+9311+,9311,+,Piata Fraternitatii,0.05903,32.0
+9311-,9311,-,Piata Fraternitatii,0.18125,27.899999999999995
+9313+,9313,+,Piata Fraternitatii,0.19259,23.2
+9313-,9313,-,Piata Fraternitatii,0.05858,40.0
+9314+,9314,+,Strada Bistritei,0.08054,20.0
+9314-,9314,-,Strada Bistritei,0.21455,29.700000000000003
+9316+,9316,+,Strada Bistritei,0.17367,20.0
+9316-,9316,-,Strada Bistritei,0.01651,20.0
+9317+,9317,+,Strada Inau,0.06927,20.0
+9317-,9317,-,Strada Inau,0.15715,20.0
+9318+,9318,+,Strada Progresului,0.0883,20.0
+9318-,9318,-,Strada Progresului,0.06927,20.0
+9319+,9319,+,Strada Teodor Mihali,0.06681,20.0
+9319-,9319,-,Strada Teodor Mihali,0.15512,20.0
+9321+,9321,+,Strada Ludvig Van Beethoven,0.27915,28.899999999999995
+9321-,9321,-,Strada Ludvig Van Beethoven,0.05781,33.0
+9322+,9322,+,Strada Actorului,0.28876,28.399999999999995
+9322-,9322,-,Strada Actorului,0.22134,28.0
+9323+,9323,+,Bulevardul Nicolae Titulescu,0.22555,35.0
+9323-,9323,-,Bulevardul Nicolae Titulescu,0.18586,28.700000000000003
+9324+,9324,+,Strada Iugoslaviei,0.25358,24.9
+9324-,9324,-,Strada Iugoslaviei,0.11688,31.100000000000005
+9325+,9325,+,Strada Take Ionescu,0.16736,23.0
+9326+,9326,+,Strada Constantin Brancoveanu,0.0517,30.0
+9327-,9327,-,Strada Ariesului,0.10747,25.9
+9329+,9329,+,Strada Baladei,0.09501,39.6
+9329-,9329,-,Strada Baladei,0.03798,40.0
+9330+,9330,+,Strada Ludvig Van Beethoven,0.12511,40.0
+9330-,9330,-,Strada Ludvig Van Beethoven,0.05702,40.0
+9331+,9331,+,Strada Artelor,0.16864,39.0
+9331-,9331,-,Strada Artelor,0.12511,40.0
+9332+,9332,+,Strada Actorului,0.11937,32.5
+9332-,9332,-,Strada Actorului,0.16864,40.0
+9333+,9333,+,Aleea Godeanu,0.0439,32.0
+9333-,9333,-,Aleea Godeanu,0.11937,33.2
+9334+,9334,+,Bulevardul Nicolae Titulescu,0.08728,30.100000000000005
+9334-,9334,-,Bulevardul Nicolae Titulescu,0.13119,29.0
+9336+,9336,+,Strada Semenicului,0.04227,27.600000000000005
+9336-,9336,-,Strada Semenicului,0.05903,32.0
+9337+,9337,+,Strada Ludvig Van Beethoven,0.03558,28.700000000000003
+9337-,9337,-,Strada Ludvig Van Beethoven,0.17365,29.0
+9339+,9339,+,Strada Gorunului,0.3014,34.4
+9339-,9339,-,Strada Gorunului,0.01341,38.9
+9340+,9340,+,Strada Iazului,0.22116,38.0
+9340-,9340,-,Strada Iazului,0.28635,33.2
+9341+,9341,+,Strada Calan,0.17362,43.0
+9341-,9341,-,Strada Calan,0.29401,38.7
+9342+,9342,+,Strada Rasaritului,0.03123,40.0
+9342-,9342,-,Strada Rasaritului,0.132,41.2
+9344+,9344,+,Strada Henri Barbusse,0.08892,29.0
+9344-,9344,-,Strada Henri Barbusse,0.04137,36.0
+9345+,9345,+,Strada Cibinului,0.2706,22.3
+9345-,9345,-,Strada Cibinului,0.04755,36.0
+9346+,9346,+,Strada Fabricii,0.0432,36.5
+9346-,9346,-,Strada Fabricii,0.18343,31.600000000000005
+9348+,9348,+,Strada Fabricii,0.14455,21.4
+9348-,9348,-,Strada Fabricii,0.04517,27.200000000000003
+9349+,9349,+,Strada Magura,0.21887,26.700000000000003
+9349-,9349,-,Strada Magura,0.09937,20.0
+9350+,9350,+,Strada Inului,0.06426,21.6
+9350-,9350,-,Strada Inului,0.25096,26.399999999999995
+9351+,9351,+,Strada Fabricii De Zahar,0.04113,22.0
+9351-,9351,-,Strada Fabricii De Zahar,0.19201,22.0
+9353+,9353,+,Strada Bobalnei,0.14738,31.0
+9353-,9353,-,Strada Bobalnei,0.03668,29.0
+9354+,9354,+,Strada Campul Painii,0.052,29.0
+9354-,9354,-,Strada Campul Painii,0.20111,31.0
+9356+,9356,+,Strada Fabricii,0.15885,32.9
+9356-,9356,-,Strada Fabricii,0.02434,44.8
+9357+,9357,+,Strada Magura,0.07033,30.0
+9357-,9357,-,Strada Magura,0.25696,22.9
+9358+,9358,+,Strada Banilor,0.04764,32.0
+9358-,9358,-,Strada Banilor,0.11797,26.799999999999997
+9360+,9360,+,Strada Gradinarilor,0.05304,33.0
+9360-,9360,-,Strada Gradinarilor,0.03416,28.0
+9361+,9361,+,Strada Fabricii De Zahar,0.04673,28.0
+9361-,9361,-,Strada Fabricii De Zahar,0.06561,25.8
+9363+,9363,+,Strada Trotusului,0.54252,36.5
+9363-,9363,-,Strada Trotusului,0.0325,30.0
+9364+,9364,+,Strada Ialomitei,0.26536,37.7
+9364-,9364,-,Strada Ialomitei,0.14835,30.5
+9365+,9365,+,Strada Molnar Piuariu,0.24899,37.7
+9365-,9365,-,Strada Molnar Piuariu,0.2467,39.1
+9366+,9366,+,Strada Tribunul Vladutiu,0.86875,41.6
+9366-,9366,-,Strada Tribunul Vladutiu,0.24899,37.3
+9367+,9367,+,Calea Someseni,0.08276,37.0
+9367-,9367,-,Calea Someseni,0.95151,40.9
+9369+,9369,+,Strada Fabricii De Zahar,0.19532,25.6
+9369-,9369,-,Strada Fabricii De Zahar,0.04039,28.0
+9370+,9370,+,Strada Teleorman,0.11837,21.6
+9370-,9370,-,Strada Teleorman,0.15492,24.1
+9371+,9371,+,Strada Dambovitei,0.24103,24.0
+9371-,9371,-,Strada Dambovitei,0.19185,22.9
+9372+,9372,+,Strada Aurel Vlaicu,0.00793,27.299999999999997
+9372-,9372,-,Strada Aurel Vlaicu,0.17548,23.3
+9374+,9374,+,Calea Someseni,0.23638,34.6
+9374-,9374,-,Calea Someseni,0.06648,34.8
+9375+,9375,+,Strada Bega,0.10248,32.0
+9375-,9375,-,Strada Bega,0.18798,34.9
+9376+,9376,+,Strada Dunarii,0.09471,27.0
+9376-,9376,-,Strada Dunarii,0.19719,29.799999999999997
+9378+,9378,+,Bulevardul Muncii,0.70233,27.600000000000005
+9378-,9378,-,Bulevardul Muncii,0.14564,45.5
+9379+,9379,+,Strada Barc II,0.14149,23.1
+9379-,9379,-,Strada Barc II,0.62072,25.3
+9380+,9380,+,Strada Colectivistilor,0.35842,50.0
+9380-,9380,-,Strada Colectivistilor,0.10701,20.0
+9381+,9381,+,Strada Ostasilor,0.22824,30.399999999999995
+9381-,9381,-,Strada Ostasilor,0.35842,50.0
+9382+,9382,+,Strada Traian Vuia (DN1C),0.04105,37.0
+9382-,9382,-,Strada Traian Vuia (DN1C),0.2693,28.700000000000003
+9384+,9384,+,Strada Morii,0.1808,43.2
+9384-,9384,-,Strada Morii,0.07343,36.0
+9385+,9385,+,Strada Pintea Viteazul,0.48263,40.3
+9385-,9385,-,Strada Pintea Viteazul,0.10737,50.0
+9386+,9386,+,Strada Barc II,0.0115,38.0
+9386-,9386,-,Strada Barc II,0.49414,39.3
+9388+,9388,+,Strada Barc I,0.18827,13.600000000000001
+9388-,9388,-,Strada Barc I,0.12206,16.2
+9389+,9389,+,Strada Branului,0.5375,35.9
+9389-,9389,-,Strada Branului,0.06621,10.0
+9390+,9390,+,Strada Octavian Bancila,0.013,31.0
+9390-,9390,-,Strada Octavian Bancila,0.55507,35.6
+9392+,9392,+,Strada Pintea Viteazul,0.45374,27.799999999999997
+9392-,9392,-,Strada Pintea Viteazul,0.0292,27.0
+9393+,9393,+,Strada Barc III,0.15278,31.0
+9393-,9393,-,Strada Barc III,0.42454,27.0
+9394+,9394,+,Strada Barc I,0.01733,38.0
+9394-,9394,-,Strada Barc I,0.15278,27.0
+9395+,9395,+,Strada Grigore Ignat,0.06366,38.7
+9395-,9395,-,Strada Grigore Ignat,0.05218,30.799999999999997
+9397+,9397,+,Strada Oasului,0.17298,31.700000000000003
+9397-,9397,-,Strada Oasului,0.05162,36.0
+9398+,9398,+,Strada N. Romanul,0.1127,31.0
+9398-,9398,-,Strada N. Romanul,0.23407,38.0
+9400+,9400,+,Strada Gheorghe Asachi,0.03843,23.5
+9400-,9400,-,Strada Gheorghe Asachi,0.01902,26.0
+9401+,9401,+,Strada Iris,0.08465,29.0
+9401-,9401,-,Strada Iris,0.0194,25.0
+9402+,9402,+,Strada Nadasel,0.04283,26.0
+9402-,9402,-,Strada Nadasel,0.12748,26.899999999999995
+9404+,9404,+,Strada N. Romanul,0.07805,32.5
+9404-,9404,-,Strada N. Romanul,0.02078,27.0
+9405+,9405,+,Strada Jan Huss,0.08313,32.0
+9405-,9405,-,Strada Jan Huss,0.05727,34.0
+9406+,9406,+,Strada Ovidiu,0.12405,31.0
+9406-,9406,-,Strada Ovidiu,0.20718,32.4
+9408+,9408,+,Strada Sobarilor,0.06816,26.3
+9408-,9408,-,Strada Sobarilor,0.01202,29.0
+9409+,9409,+,Strada Iris,0.1952,25.0
+9409-,9409,-,Strada Iris,0.05613,28.0
+9410+,9410,+,Strada Nadasel,0.0848,30.0
+9410-,9410,-,Strada Nadasel,0.28001,27.299999999999997
+9412+,9412,+,Strada Ovidiu,0.10946,42.6
+9412-,9412,-,Strada Ovidiu,0.09164,39.0
+9413+,9413,+,Strada Codru Dragusanu,0.0905,35.1
+9413-,9413,-,Strada Codru Dragusanu,0.01782,46.0
+9414+,9414,+,Strada Bujorului,0.10394,43.8
+9414-,9414,-,Strada Bujorului,0.0905,34.8
+9415+,9415,+,Strada Byron,0.31641,41.1
+9415-,9415,-,Strada Byron,0.14065,42.2
+9416+,9416,+,Strada Fabricii,0.02626,41.9
+9416-,9416,-,Strada Fabricii,0.30324,37.1
+9418+,9418,+,DN1F,0.58285,40.4
+9418-,9418,-,DN1F,0.08084,31.899999999999995
+9419+,9419,+,Strada Garii,0.1768,37.5
+9419-,9419,-,Strada Garii,0.50201,42.0
+9420+,9420,+,Strada Vrancea,0.07084,32.0
+9420-,9420,-,Strada Vrancea,0.24765,35.6
+9422+,9422,+,Strada Fabricii De Chibrituri,0.15954,44.4
+9422-,9422,-,Strada Fabricii De Chibrituri,0.0281,39.1
+9423+,9423,+,Strada Branduselor,0.32812,46.6
+9423-,9423,-,Strada Branduselor,0.13144,44.6
+9424+,9424,+,Strada Stephenson,0.16316,41.5
+9424-,9424,-,Strada Stephenson,0.32812,46.8
+9425+,9425,+,Strada Oasului,0.02466,41.1
+9425-,9425,-,Strada Oasului,0.18783,36.2
+9427+,9427,+,Strada Piatra Craiului,0.17467,27.200000000000003
+9427-,9427,-,Strada Piatra Craiului,0.04357,30.0
+9428+,9428,+,Strada Atelierului,0.433,40.6
+9428-,9428,-,Strada Atelierului,0.13109,31.700000000000003
+9429+,9429,+,Strada Trandafirilor,0.6355,27.5
+9429-,9429,-,Strada Trandafirilor,0.28666,44.0
+9430+,9430,+,Strada Giordano Bruno,0.06806,25.0
+9430-,9430,-,Strada Giordano Bruno,0.54533,35.7
+9432+,9432,+,Calea Corneliu Coposu,0.08608,28.200000000000003
+9432-,9432,-,Calea Corneliu Coposu,0.03458,32.0
+9433+,9433,+,Strada Piatra Craiului,0.03331,28.0
+9433-,9433,-,Strada Piatra Craiului,0.0848,35.0
+9435+,9435,+,Strada Buhusi,0.2292,41.9
+9435-,9435,-,Strada Buhusi,0.07665,36.0
+9436+,9436,+,Strada Aramei,0.25636,38.0
+9436-,9436,-,Strada Aramei,0.15255,39.0
+9437+,9437,+,Strada Magaziei,0.16801,39.0
+9437-,9437,-,Strada Magaziei,0.25636,33.0
+9438+,9438,+,Strada Carpati,0.23426,39.8
+9438-,9438,-,Strada Carpati,0.16801,38.0
+9439+,9439,+,Strada Mecanicilor,0.02787,20.0
+9439-,9439,-,Strada Mecanicilor,0.26213,35.1
+9441+,9441,+,Piata Garii,0.05564,28.0
+9441-,9441,-,Piata Garii,0.01078,34.4
+9442+,9442,+,Strada K\u0151v\xe1ri L\xe1szl\xf3,0.26575,31.5
+9442-,9442,-,Strada K\u0151v\xe1ri L\xe1szl\xf3,0.06802,28.299999999999997
+9443+,9443,+,Strada Conductorilor,0.2013,25.9
+9443-,9443,-,Strada Conductorilor,0.23315,34.6
+9444+,9444,+,Strada Romulus Vuia,0.02618,32.5
+9444-,9444,-,Strada Romulus Vuia,0.22899,26.700000000000003
+9446+,9446,+,Strada K\u0151v\xe1ri L\xe1szl\xf3,0.06174,27.100000000000005
+9446-,9446,-,Strada K\u0151v\xe1ri L\xe1szl\xf3,0.0346,26.0
+9447+,9447,+,Strada Suceava,0.11764,28.0
+9447-,9447,-,Strada Suceava,0.02713,28.0
+9448+,9448,+,Strada Romulus Vuia,0.04271,32.0
+9448-,9448,-,Strada Romulus Vuia,0.16036,30.799999999999997
+9450+,9450,+,Strada Parcul Feroviarilor,0.08932,43.8
+9450-,9450,-,Strada Parcul Feroviarilor,0.01123,40.0
+9451+,9451,+,Strada Ecaterina Varga,0.19053,50.0
+9451-,9451,-,Strada Ecaterina Varga,0.07808,43.6
+9452+,9452,+,Strada Zizinului,0.21894,45.8
+9452-,9452,-,Strada Zizinului,0.19053,50.0
+9453+,9453,+,Strada Paris,0.14018,26.899999999999995
+9453-,9453,-,Strada Paris,0.21894,39.2
+9454+,9454,+,Strada Rosiori,0.0681,30.0
+9454-,9454,-,Strada Rosiori,0.14018,29.0
+9455+,9455,+,Strada Ion Viteazul,0.07275,27.0
+9455-,9455,-,Strada Ion Viteazul,0.14086,30.0
+9458+,9458,+,Strada Rasaritului,0.12316,30.0
+9458-,9458,-,Strada Rasaritului,0.09227,30.0
+9460+,9460,+,Strada Rasaritului,0.13765,44.5
+9460-,9460,-,Strada Rasaritului,0.0644,40.0
+9461+,9461,+,Strada Patriciu Barbu,0.27534,44.3
+9461-,9461,-,Strada Patriciu Barbu,0.101,43.1
+9462+,9462,+,Strada Marasesti,0.05169,30.0
+9462-,9462,-,Strada Marasesti,0.24759,44.0
+9463+,9463,+,Strada Anton Pann,0.06259,30.0
+9463-,9463,-,Strada Anton Pann,0.11428,20.0
+9465+,9465,+,Strada Parcul Feroviarilor,0.0913,30.0
+9465-,9465,-,Strada Parcul Feroviarilor,0.04664,20.0
+9466+,9466,+,Strada Porumbeilor,0.05615,30.0
+9466-,9466,-,Strada Porumbeilor,0.04465,20.0
+9467+,9467,+,Piata Abator,0.05181,29.5
+9467-,9467,-,Piata Abator,0.10797,20.0
+9469+,9469,+,Strada Paris,0.12017,24.8
+9469-,9469,-,Strada Paris,0.09723,32.0
+9470+,9470,+,Strada Nicolae Cristea,0.10586,28.0
+9470-,9470,-,Strada Nicolae Cristea,0.02293,26.0
+9471+,9471,+,Strada Scortarilor,0.03901,30.0
+9471-,9471,-,Strada Scortarilor,0.14487,29.299999999999997
+9473+,9473,+,Strada Gheorghe Lazar,0.04672,29.5
+9473-,9473,-,Strada Gheorghe Lazar,0.02522,30.0
+9474+,9474,+,Strada Onisifor Ghibu,0.16055,14.199999999999998
+9474-,9474,-,Strada Onisifor Ghibu,0.02149,29.0
+9475+,9475,+,Strada Cernavoda,0.1174,10.0
+9475-,9475,-,Strada Cernavoda,0.16055,14.199999999999998
+9476+,9476,+,Strada Gorunului,0.16786,20.0
+9476-,9476,-,Strada Gorunului,0.1174,10.0
+9477+,9477,+,Strada Iazului,0.07943,20.0
+9477-,9477,-,Strada Iazului,0.2473,20.0
+9479+,9479,+,Strada Henri Barbusse,0.17034,36.3
+9479-,9479,-,Strada Henri Barbusse,0.01505,40.4
+9480+,9480,+,Strada Scortarilor,0.06947,25.0
+9480-,9480,-,Strada Scortarilor,0.2264,33.3
+9482+,9482,+,Strada George Cosbuc,0.33647,35.4
+9482-,9482,-,Strada George Cosbuc,0.0772,34.0
+9483+,9483,+,Strada Mihai Eminescu,0.28975,35.9
+9483-,9483,-,Strada Mihai Eminescu,0.25927,36.0
+9484+,9484,+,Strada Vasile Alecsandri,0.23414,34.2
+9484-,9484,-,Strada Vasile Alecsandri,0.3114,37.1
+9485+,9485,+,Strada George Baritiu,0.07323,28.700000000000003
+9485-,9485,-,Strada George Baritiu,0.29582,26.399999999999995
+9487+,9487,+,Splaiul Independentei,0.19315,20.0
+9487-,9487,-,Splaiul Independentei,0.08633,27.0
+9488-,9488,-,Strada Virgil Fulicea,0.10682,29.100000000000005
+9489-,9489,-,Calea Motilor,0.1293,25.3
+9491+,9491,+,Strada Marginasa,0.13599,31.100000000000005
+9491-,9491,-,Strada Marginasa,0.07091,34.0
+9492+,9492,+,Strada Remetea,0.21921,30.200000000000003
+9492-,9492,-,Strada Remetea,0.03856,39.0
+9493+,9493,+,Strada Pastorului,0.01379,26.0
+9493-,9493,-,Strada Pastorului,0.22205,22.6
+9494+,9494,+,Strada Piezisa,0.41234,25.5
+9494-,9494,-,Strada Piezisa,0.01379,26.0
+9495+,9495,+,Politia Centrului Universitar Hasdeu,0.10307,30.0
+9495-,9495,-,Politia Centrului Universitar Hasdeu,0.41234,25.6
+9496+,9496,+,Strada Ion Creanga,0.01489,31.0
+9496-,9496,-,Strada Ion Creanga,0.11796,27.200000000000003
+9498+,9498,+,Calea Manastur,0.15334,26.1
+9498-,9498,-,Calea Manastur,0.03508,27.0
+9499+,9499,+,Strada Bogdan P. Hasdeu,0.38074,30.0
+9499-,9499,-,Strada Bogdan P. Hasdeu,0.15722,30.0
+9500+,9500,+,Strada Prunilor,0.04103,27.0
+9500-,9500,-,Strada Prunilor,0.38281,29.600000000000005
+9502-,9502,-,Strada Bogdan P. Hasdeu,0.04525,23.0
+9503+,9503,+,Strada Ciprian Porumbescu,0.09887,25.0
+9503-,9503,-,Strada Ciprian Porumbescu,0.23482,21.1
+9504+,9504,+,Strada Pajistei,0.05195,26.0
+9504-,9504,-,Strada Pajistei,0.15083,29.0
+9506+,9506,+,Strada Gheorghe Dima,0.28603,29.399999999999995
+9506-,9506,-,Strada Gheorghe Dima,0.03212,29.0
+9508+,9508,+,Strada Pastorului,0.14369,27.0
+9508-,9508,-,Strada Pastorului,0.2539,31.799999999999997
+9509+,9509,+,Strada Colibita,0.01911,29.0
+9509-,9509,-,Strada Colibita,0.3881,27.5
+9510+,9510,+,Strada Sighisoarei,0.03483,28.0
+9510-,9510,-,Strada Sighisoarei,0.22755,39.9
+9512+,9512,+,Strada Clinicilor,0.32281,28.399999999999995
+9513+,9513,+,Strada Neagra,0.02816,31.0
+9514+,9514,+,Strada Ion Creanga,0.02413,29.0
+9516+,9516,+,Strada Bogdan P. Hasdeu,0.02144,30.399999999999995
+9516-,9516,-,Strada Bogdan P. Hasdeu,0.01325,32.0
+9517+,9517,+,Strada Prof. Victor Babes,0.20344,31.899999999999995
+9517-,9517,-,Strada Prof. Victor Babes,0.00818,32.0
+9518+,9518,+,Strada Republicii,0.0581,28.299999999999997
+9518-,9518,-,Strada Republicii,0.91339,31.399999999999995
+9520+,9520,+,Strada Bogdan P. Hasdeu,0.02144,32.0
+9520-,9520,-,Strada Bogdan P. Hasdeu,0.00818,31.0
+9521+,9521,+,Strada Pasteur,0.397,20.0
+9521-,9521,-,Strada Pasteur,0.01325,30.0
+9522+,9522,+,Strada Ciprian Porumbescu,0.31663,29.399999999999995
+9522-,9522,-,Strada Ciprian Porumbescu,0.39221,35.6
+9523+,9523,+,Strada Iuliu Moldovan,0.13001,35.0
+9523-,9523,-,Strada Iuliu Moldovan,0.06663,40.0
+9524+,9524,+,Strada Sighisoarei,0.01645,32.0
+9524-,9524,-,Strada Sighisoarei,0.14647,40.0
+9526+,9526,+,Strada Prof. Gheorghe Marinescu,0.07383,30.700000000000003
+9526-,9526,-,Strada Prof. Gheorghe Marinescu,0.00904,39.0
+9527+,9527,+,Strada Pajistei,0.13492,33.4
+9527-,9527,-,Strada Pajistei,0.00539,39.0
+9528+,9528,+,Strada Gheorghe Dima,0.06946,33.0
+9528-,9528,-,Strada Gheorghe Dima,0.15782,34.5
+9530+,9530,+,Strada Prof. Gheorghe Marinescu,0.07383,30.700000000000003
+9531+,9531,+,Aleea Mestecenilor,0.09466,32.4
+9532+,9532,+,Strada Gheorghe Dima,0.11523,27.600000000000005
+9532-,9532,-,Strada Gheorghe Dima,0.09466,24.1
+9533+,9533,+,Strada Pasteur,0.14789,28.100000000000005
+9533-,9533,-,Strada Pasteur,0.11523,27.899999999999995
+9534+,9534,+,Strada Turturicii,0.17083,35.1
+9534-,9534,-,Strada Turturicii,0.14789,27.799999999999997
+9535+,9535,+,Strada Observatorului,0.0832,28.700000000000003
+9535-,9535,-,Strada Observatorului,0.20193,32.4
+9536+,9536,+,Strada Lunii,0.04495,29.100000000000005
+9536-,9536,-,Strada Lunii,0.10443,34.2
+9538+,9538,+,Strada Viilor,0.10972,34.0
+9538-,9538,-,Strada Viilor,0.04026,34.0
+9539+,9539,+,Strada Sighisoarei,0.0952,35.0
+9539-,9539,-,Strada Sighisoarei,0.06946,30.0
+9540+,9540,+,Strada Zorilor,0.15764,33.2
+9540-,9540,-,Strada Zorilor,0.0952,30.899999999999995
+9541+,9541,+,Strada Pajistei,0.26193,34.8
+9541-,9541,-,Strada Pajistei,0.15764,35.4
+9542+,9542,+,Strada Castanilor,0.28045,33.6
+9542-,9542,-,Strada Castanilor,0.26193,34.9
+9543+,9543,+,Strada Pasteur,0.12305,32.8
+9543-,9543,-,Strada Pasteur,0.28045,34.1
+9544+,9544,+,Strada Luceafarului,0.18935,30.700000000000003
+9544-,9544,-,Strada Luceafarului,0.12305,35.8
+9545+,9545,+,Strada Observatorului,0.04027,35.0
+9545-,9545,-,Strada Observatorului,0.23954,33.8
+9547+,9547,+,Strada Prof. Gheorghe Marinescu,0.397,20.0
+9547-,9547,-,Strada Prof. Gheorghe Marinescu,0.01489,31.0
+9548+,9548,+,Strada Iuliu Moldovan,0.22668,38.5
+9548-,9548,-,Strada Iuliu Moldovan,0.76059,33.1
+9549+,9549,+,Strada Ciresilor,0.16622,20.0
+9549-,9549,-,Strada Ciresilor,0.22668,32.3
+9550+,9550,+,Strada Viilor,0.19639,41.0
+9550-,9550,-,Strada Viilor,0.16622,20.0
+9551+,9551,+,Strada Trascaului,0.15828,34.6
+9551-,9551,-,Strada Trascaului,0.19639,37.5
+9552+,9552,+,Strada Zorilor,0.26103,26.1
+9552-,9552,-,Strada Zorilor,0.20834,30.899999999999995
+9553+,9553,+,Strada Castanilor,0.12676,29.0
+9553-,9553,-,Strada Castanilor,0.23246,27.399999999999995
+9554+,9554,+,Strada Gheorghe Dima,0.07374,30.0
+9554-,9554,-,Strada Gheorghe Dima,0.45412,30.600000000000005
+9556+,9556,+,Strada Colibita,0.13301,27.299999999999997
+9556-,9556,-,Strada Colibita,0.03342,18.2
+9557+,9557,+,Strada Gheorghe Dima,0.23684,29.600000000000005
+9557-,9557,-,Strada Gheorghe Dima,0.09958,21.1
+9558+,9558,+,Strada Pasteur,0.11704,30.5
+9558-,9558,-,Strada Pasteur,0.28252,31.399999999999995
+9559+,9559,+,Strada Luceafarului,0.10014,32.7
+9559-,9559,-,Strada Luceafarului,0.07267,30.5
+9560+,9560,+,Strada Privelistii,0.005,32.0
+9560-,9560,-,Strada Privelistii,0.10014,31.700000000000003
+9561+,9561,+,Strada Observatorului,0.06626,31.0
+9561-,9561,-,Strada Observatorului,0.07126,29.100000000000005
+9563+,9563,+,Strada Napoca,0.12009,20.8
+9564+,9564,+,Strada Inocentiu Micu Klein,0.1013,24.1
+9565+,9565,+,Strada Avram Iancu,0.05449,28.0
+9567+,9567,+,Strada Observatorului,0.17999,33.1
+9567-,9567,-,Strada Observatorului,0.05018,37.5
+9568+,9568,+,Strada Pasarelelor,0.14007,35.0
+9568-,9568,-,Strada Pasarelelor,0.13971,37.2
+9569+,9569,+,Strada Eugen Ionesco,0.25926,36.1
+9569-,9569,-,Strada Eugen Ionesco,0.14007,35.0
+9570+,9570,+,Strada Rapsodiei,0.16927,36.7
+9570-,9570,-,Strada Rapsodiei,0.25926,38.9
+9571+,9571,+,Strada Viilor,0.03373,34.0
+9571-,9571,-,Strada Viilor,0.20301,36.6
+9573+,9573,+,Strada Primaverii,0.30411,27.899999999999995
+9573-,9573,-,Strada Primaverii,0.04436,26.799999999999997
+9574+,9574,+,Strada Mogosoaia,0.11199,31.399999999999995
+9574-,9574,-,Strada Mogosoaia,0.30597,22.8
+9575+,9575,+,Strada Campului,0.06213,28.0
+9575-,9575,-,Strada Campului,0.17809,28.200000000000003
+9577+,9577,+,Strada Primaverii,0.29244,26.5
+9577-,9577,-,Strada Primaverii,0.02521,32.0
+9578+,9578,+,Strada Mogosoaia,0.18644,31.5
+9578-,9578,-,Strada Mogosoaia,0.36524,25.5
+9579+,9579,+,Strada Campului,0.07459,30.0
+9579-,9579,-,Strada Campului,0.17478,24.9
+9581+,9581,+,Strada Almasului,0.22952,27.0
+9581-,9581,-,Strada Almasului,0.04341,27.0
+9582+,9582,+,Strada Ion Mester,0.18183,27.799999999999997
+9582-,9582,-,Strada Ion Mester,0.23602,28.100000000000005
+9583+,9583,+,Strada Izlazului,0.02757,36.0
+9585+,9585,+,Strada Izlazului,0.1243,29.399999999999995
+9585-,9585,-,Strada Izlazului,0.02751,37.4
+9586+,9586,+,Strada Bucegi,0.12876,32.8
+9586-,9586,-,Strada Bucegi,0.09672,31.899999999999995
+9587+,9587,+,Aleea Moldoveanu,0.54582,35.6
+9587-,9587,-,Aleea Moldoveanu,0.12876,36.0
+9588+,9588,+,Aleea Retezat,0.16037,32.9
+9588-,9588,-,Aleea Retezat,0.54582,36.4
+9589+,9589,+,Aleea Negoiu,0.27094,33.7
+9589-,9589,-,Aleea Negoiu,0.16037,34.1
+9590+,9590,+,Aleea Borsa,0.12706,22.0
+9590-,9590,-,Aleea Borsa,0.27094,33.2
+9591+,9591,+,Aleea Cioplea,0.22123,37.8
+9591-,9591,-,Aleea Cioplea,0.12706,29.899999999999995
+9592+,9592,+,Aleea Vidraru,0.05304,38.0
+9592-,9592,-,Aleea Vidraru,0.22123,43.0
+9593+,9593,+,Strada Campului,0.0242,42.0
+9593-,9593,-,Strada Campului,0.07724,32.0
+9595+,9595,+,Calea Floresti,0.12222,22.0
+9595-,9595,-,Calea Floresti,0.05197,28.799999999999997
+9596+,9596,+,Aleea Padin,0.10547,31.700000000000003
+9596-,9596,-,Aleea Padin,0.07024,30.0
+9597+,9597,+,Strada Grigore Alexandrescu,0.021,33.0
+9597-,9597,-,Strada Grigore Alexandrescu,0.12647,30.899999999999995
+9599+,9599,+,Strada Grigore Alexandrescu,0.0967,32.1
+9600+,9600,+,Aleea Rucar,0.08515,28.0
+9601+,9601,+,Aleea Peana,0.08918,29.799999999999997
+9602+,9602,+,Strada Primaverii,0.03006,34.0
+9602-,9602,-,Strada Primaverii,0.11924,25.0
+9604+,9604,+,Strada Primaverii,0.39896,32.9
+9604-,9604,-,Strada Primaverii,0.0342,29.899999999999995
+9605+,9605,+,Strada Bucegi,0.03659,29.5
+9605-,9605,-,Strada Bucegi,0.33023,33.5
+9606+,9606,+,Aleea Ciucas,0.02107,25.0
+9606-,9606,-,Aleea Ciucas,0.05766,30.700000000000003
+9608+,9608,+,Aleea Parang,0.07026,26.1
+9609+,9609,+,Aleea Gurghiu,0.11731,28.899999999999995
+9610+,9610,+,Aleea Iezer,0.01902,20.0
+9611+,9611,+,Aleea Parang sud,0.02501,19.0

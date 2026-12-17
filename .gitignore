@@ -1,0 +1,9 @@
+# Exceeds GitHub's 100 MB file limit (pre-cached as cluj_wide.npz + cluj_nodes.csv)
+data/here_romania/cluj.csv
+
+# Jupyter / Python / OS
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
